@@ -8,31 +8,31 @@ Every morning a GitHub Action collects the stories that are blowing up worldwide
 Each day gets its own file in the [`news/`](news) folder, and the latest list is shown below.
 
 <!-- NEWS:START -->
-## Viral news for 2026-11-28
+## Viral news for 2026-11-29
 
 ### Top headlines worldwide
-1. [Postponed Macy's 100th Thanksgiving parade mostly the same, but now with LL Cool J and Gloria Gaynor](https://news.google.com/rss/articles/CBMiowFBVV95cUxOeC1wZnNnelN2SjMyN0M3c1ByRU13Vmlsd2NlLWlxdzlDY04tRE5HRGZaNjhPNkFpSGNfa0VXdXp2em1maDdwb1huWjJrRlh5RGV5RG5JSy1icWUydXFlZ3V4U2hYM0JEeC1UVS04WEFmOEhROW8tRnkwTnE1cmpzYkMzTFhPVU10bktPZ05jS2luZ210SDVmRWNMSXJma2tMU2Z3?oc=5) (AP News)
-2. [Iran War Updates: U.S. forces disable commercial ship that allegedly tried to breach blockade on Iranian ports](https://news.google.com/rss/articles/CBMilAFBVV95cUxPa0lGZ2x0YXZLeTRTdE1zN09yX3E5enVIX0ZnUmhUVDVfMlVNeVpqUmlxN3ZLZFM1X2hfZGl0MVZmV1ZQZTFoUkpFNDVMM3E5bVhpZTRWdWZ5SVQtTEx6UFBGRWRkNjM0b0hvbnRpNzJscmVLMG95Mk1vUGt0YW1DQmxxbTZzUEVVOFJWdTVGNThiLU9G?oc=5) (CBS News)
-3. [Trump officials to speed president’s projects with special meeting before new Congress](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcHowUF95QnR0SlhpUlJPV2NWSHZHMGxrOUx4S2gwbTNXY2h6MWxvQ1lRYlhYcEs5c1JWdTVPVlMwOUs5UVRpOVlub3VibHprOWVHNndja0Y3YUdubmExbHV2T01UMVpobVhpYTl3X2xKX0FtTFBadk5xc3lzWF9fOVZFTk81Z3lTc24xbzR6OHI5alFSM3UwcE9IYThQRmZVR0l5aU9MZ2YzdG9mZFh0cERwakZrc0VtRGNKQko2TXVJZw?oc=5) (The Washington Post)
-4. [Thanksgiving storms leave nearly a million without power across the US](https://news.google.com/rss/articles/CBMisgFBVV95cUxOV05RRm9ueHQ3Qmdpb09FZUJxVWN4R3JUVGk5SWI5SGh3MlNJZGVxTXNrRURzTmN1OWgzejIxN0dxSzZfTjNaaV9paGZfN3I1cVZUOTJMYTlEdUFlUFZEN2ItM01pVVMtWEcwVVczQjBtMUVfeFc0Y2MzbDdRSlFzcXRPMnRMWUdkSFRjTHUwS281OVBMTnNQV2Q2Y21LM1pCZ3dXa19zVFFSQ0RsTndLMFVR0gG3AUFVX3lxTFBLT2JDS2VjblItcVVUbkdIUWZXc1IwcUJGSGNKZTZUUHhhYXlrazIyZGtXNDFvaGJSOGxmVEZYVDVzM1ZIdWU3cEJJbXNuSC1ybjNUQmcwa21vY3VPTWkwRTBMVHREWENlNTg3ajdFUTFRcU1McVJMWF9VSTB4UGxzTzVpWlZjSU5sQjZTNXJyYnJPTEc3NFIwM3Q3LVZIV1NyV0cyYktESTEzR1drcFdLaHQwclBnbw?oc=5) (Al Jazeera)
-5. [EXCLUSIVE: Russian military flotilla bound for Libya turns around after warship sunk on November 22, sources say](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYmlHdGhKd3RFRUNYajhTdlVqdUdrckt5RmtIZEltNjE0OTVPMDhaSS1DTFlGQTU5Z19LRFpLRmpXdVJkcVpRY19iLU40eXpEWUhYdDNjMXhfRkJqckxleW8tY25rOVJFTzlGeGVaUTlwb1M1NVBXSzQwSG9hX2VQR1JiMVhXYk1mdG01ei1nR1ZmOFY5RWpnejVHRkJSa2RVTHRLeURHS3hCSHJMcGluWG1fQWNjS19wTy1RejVTWE5BMW8?oc=5) (Reuters)
-6. [Where high tides set records on both coasts this week](https://news.google.com/rss/articles/CBMiowFBVV95cUxOMjM2T0xkSDhDenlaaTVRbG9IYVBXNFpCZ1NDUTUxVmREdF85MUJtbnVjZnpKOUt6djVsT0VhdEZ6eVpDY2lzSXRfTEt4TldqanVsYlR1b1EyaWIxZjJ4Z0tvMk9QSWdjZDVXTEQzbklXNFQ4S0lScnB5eUxEZ19PY3JJTUxrY0ZTQmpobnlHY3pwQ21jUGpEWUt6RW5XajRCRlFJ?oc=5) (The Washington Post)
-7. [Two planes clip wings at Reagan National Airport](https://news.google.com/rss/articles/CBMingFBVV95cUxNU1JBQ1NyNU5ldGtkRDVpMDY4QmQtU2s0T1Q4VnJMS01IQUtIa2Qtd01BMVNaVktUY3g2Qml2bnY4WmlXdVc4YUEyMkh5ekxyZWhsVjVPbU54X3B2OUwwOFRia3pwTmNDRGRyRFExdzc5Y0lQWXNWM3ZhTjJCY1FHdEVRSmhJSUVBZlpQSHBiT290akFrTjRXWElEeWVmQQ?oc=5) (The Washington Post)
-8. [Parts of the US clean up, power being restored after Thanksgiving storm soaks East Coast](https://news.google.com/rss/articles/CBMiowFBVV95cUxPWjRuNThwR0c4LU54RVBVM3kzcFFCOGFmR0szVnA2SUI1aW55bTMtWWlvZ1FYLUVLZmNEYk1HM2ZGZmotc09Wck9ySldYcW9zTWZaeUw5eFVoNUxrcFo0aDNmejFnbzkwTmNhRDUyamhlWHpWNTFwb1BiRUlqV0ZMUllxV3lnU2NzYnlfSUhNWUVyV09WcE9wN0pmeGp5d011djRj?oc=5) (AP News)
-9. [Andrea Stewart-Cousins, NY Senate leader, dies at 76](https://news.google.com/rss/articles/CBMimgFBVV95cUxQMkNXTVl5TndwZFpYcVRUVV92eUJ6N19wV3Z4UjJFZE03cnhxR3F0ZXM4VGMyZWJHd1ZIb1k3WnVYNkpkVnpiejdBSnJMWTB2RUlrelJzYlNGb2lOYndia1A4OV9BZjJOeHNRWkxBaXFJRDlxeVB3eDhaLXB6RUpteEs1VHphRVp6aGNHOWVfMnc1QkozM1gxVHNB0gGfAUFVX3lxTE1icFF1Unc4aFN0Zk9aRW8wdFpsMkp1V3h3Ujh6SDJxaW5TWEVPamllNWFnYXRkZkRYRFM1YXRFY1MtNFJVNmhEdmxBTzhXWHNvYjktckhQOERJLWI1emNxTnA3dlNna3AxdnhKcV9Fd2RGU1EycXRfdjk3MjRhZHNLU01FUDdxNjhiNnFLVE9JMXgtN21pWG53LW43dmhjdw?oc=5) (ABC7 New York)
-10. [Scientists Question EPA 'Zero' Lead Readings After Iowa Army Chemical Blast](https://news.google.com/rss/articles/CBMidkFVX3lxTE51eDhiT0g5eV8xMkRERUJTS2ZEVEpPcV9aaFdueHF5ZmZCMkRzYk9IUnVsMzNxR3A0M1pnM25TMWZ1NWVTUXp1dU1Ccm9DTkFOeVY5czk4dDdVR0ZFdVZsWURqWTRkOTdkcG8tTng1TWZBWDkyQVE?oc=5) (CBS News)
+1. [Israel’s Netanyahu offers to let Eisenkot lead first in power-sharing government](https://news.google.com/rss/articles/CBMivAFBVV95cUxQY2hwbjZiSXVVR0lVbHVoQV9wODREYlE5eFRhN0czMV9QSFMwMkh3UjZ2ZnhpLXFNMXZNcm9HTFQwX3F4RU40czF4dFBtdFVweG9faHJqeXdwcnNsUS1fTmJTbTJCOWFoVmRZck9hbHpCQzJReGYyNFozRFlJem95YmdWYkl2bVhrYWtjSUJPSW1lNjVTNmNSTlVfUGpLUjlIa3p5eVhSN3dwSF94b0xFRWxuVlpRcVZQOFg1MQ?oc=5) (The Washington Post)
+2. ['We lost a lot': Thousands of dollars of wine shatters on shop floor in LA earthquake](https://news.google.com/rss/articles/CBMiW0FVX3lxTE11X0dkTTREaEgxWms3ZTRqSTMtODIwTk1RRktVZU0zdWlkUGxJX1NRN3RZQmJFR1d1V19RQ0dLN3NFWUp6R2JVY2ZCMks0a3E2eXN1RVJBTXVrenM?oc=5) (BBC)
+3. [EPA says no rise in contamination after Army detonates lead azide stockpile in Iowa](https://news.google.com/rss/articles/CBMijAFBVV95cUxNQ0pMM1FXOUZzbnVIRGo0NXFFb1I0UjhYdFlpNmlqSlZ1Tk41bmVXS2NrY0V1bkRJOUVkdkhvelVZazZZLURCVmxBbThXUVNCMzdhRzYzRC04V0djTllKanltajRkVURTejZLV2pseE9HT0pVaktnTHhkNUlaRDRaWXBYeUdZa2lDdjRXMw?oc=5) (AP News)
+4. [Spain’s bellwether election will have big repercussions – for Europe and the world](https://news.google.com/rss/articles/CBMipAFBVV95cUxPcU5kRGlfQ2dKRlBjZWdLUXFrSHJRR2Faa05ZbG1JSUZvTEdwOFFPNWphSnllN0p6Qk1hUnFqOS03OWtFT1BRS3ZLOFFQVzcwWm5EWW12S3Y5eWtMVmFzd2JyMFdmVmxsQ2pkM1RBZXNtWE1rSjZHOVNTUnVqOUZ4NnNGYkd1RDBPNWxrenhsMHVpaWs4TzhNNTdZZUF5LUsySXJjMw?oc=5) (The Guardian)
+5. [After historic Macy's Parade postponement, marching bands fundraise to stay in New York](https://news.google.com/rss/articles/CBMilgFBVV95cUxNT1Q4RXlOT0lPZGFJZDBxeVg2dURvb3NaMmxyakRSd2JQbXVyemVLVUFJRjJUQlVxUV85dkM5SWZhRWZ2aHI5bFhTclEyN2dmcVdSQUNYZExJX0xheHBjTG9CbDdCdzBhRzgyVEJyaC04cnJMOHF1cExRNGRid0tmbTJtalQzSmVJbjZ4dThXMnRMRVhxTGc?oc=5) (NPR)
+6. [Iran used Elon Musk's Starlink in attacks on U.S. forces, Washington Post reports](https://news.google.com/rss/articles/CBMidkFVX3lxTE1ndUdvUnhrUk1zTTdvQnZqUHdSNGhVbzNJbGdxWTRRZHFDd2FxbEg1RC1aUTNORTZTSXpjVlNxWEVfWHNoV01QSzZFWWhrc2dCSFNXeVNreVVrNTR2SmFYckZFV1FmN1V5eXJzWlJyYVRHS3NkeEHSAXtBVV95cUxOSmpSakJxN3NycFNDc0hQc2dEU2N1WGluM1NrcVc2UlU4SnE2S0htMy11QVlmYkl1WWZkVUI2eUpLMlp5dEZEZV9COFBZblcxVlM5bnZEYm5QZ1gtbGxCdmhQc3RGenpOY1pVbTU1V1doT3RMbHZWS0MyWlk?oc=5) (CNBC)
+7. [Republicans have tried not to break with Trump on trade. It's getting harder.](https://news.google.com/rss/articles/CBMif0FVX3lxTE4wbHN0WlIzUUhBTEhOZDlmcGF5UUtPNmpTZHNPZUpWaTgwWEdiWjBNZnRjcTcwU2hQMzloTVRNY3I4UFg5VzY3STdHdjFLZExjRnpvNGp6MVhqRVNTS1VmOTU5TFdScHhGNkVZWGFkbXZmOVBJWGYtZFFLT3JtWXc?oc=5) (Politico)
+8. [Powerful Storm Is Poised to Inundate Southern California Next Week](https://news.google.com/rss/articles/CBMihAFBVV95cUxPUF9zZkhEVFdXMUNWYjlwS3ZyRFM5Nlp2Rk1ZRnpEaDdpUFlJbkFRSnVmbUlDdFZkSTJsNEtsMUEyRWZHODFqOHlQeGRfT3VRRHg0NWExVUVsNExyaXVQWmZDV3lVRGxYc1BJTUFJVWdmOHZqVWdVOUlRUUY4djl6YzNOc2E?oc=5) (The New York Times)
+9. [Trump says flooding at East Potomac golf course should push courts to allow renovations](https://news.google.com/rss/articles/CBMixgFBVV95cUxQOVRZcExvVkRXRjZEdHcwMVZLcUluYnFKTHh4aEFwMkI2TWtjSzRpY3h0MWV5WHI4U0M4Zm9VanNJZk1SanktQjA1X2tsajdlc3k3UzgwTzI5RFJkclU1SUs3R29UdGVZLXZFZElQUF93c0FhdjdKTEFveXEyVWc0UDVfbkRWQ1hoNUFXeFYtcGJPSzlJbktkME5Ka1BtdU1xeFA2bVdTNVc4ay1MU09BNVo0RG1iMTRUNXZjRWdJMC1EMXJHTVE?oc=5) (NBC News)
+10. [Uber driver attacked in Hopkins has died, HCAO says it will amend suspect's criminal charge](https://news.google.com/rss/articles/CBMigwFBVV95cUxNS2o2aUZtSnVsZ21VaWVkMTMtLXExWHUyNXNhajZueTJNUFlvZ2JxeEdoTXBENnVIOVZ1aGx3dFJ6Z0R5aFh0VXNYYnJKSXIzTXI2RHJNTVByUGFtUURuUjRGc0lZb3RvRjZ4NDc5VFVKX05aTGtSWmlDNmZKVnJXYWZhOA?oc=5) (5 EYEWITNESS NEWS)
 
 ### What the world was reading on Wikipedia yesterday
-1. [Joe Milton](https://en.wikipedia.org/wiki/Joe_Milton) (385,182 views)
-2. [.xxx](https://en.wikipedia.org/wiki/.xxx) (249,819 views)
-3. [Ramayana: Part 1](https://en.wikipedia.org/wiki/Ramayana:_Part_1) (229,774 views)
-4. [Deaths in 2026](https://en.wikipedia.org/wiki/Deaths_in_2026) (127,653 views)
-5. [Mason Rudolph (American football)](https://en.wikipedia.org/wiki/Mason_Rudolph_(American_football)) (117,924 views)
-6. [Elizabeth Holmes](https://en.wikipedia.org/wiki/Elizabeth_Holmes) (117,706 views)
-7. [List of highest-grossing Indian films](https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films) (116,885 views)
-8. [Ansel Adams](https://en.wikipedia.org/wiki/Ansel_Adams) (111,201 views)
-9. [Aaron Rodgers](https://en.wikipedia.org/wiki/Aaron_Rodgers) (110,558 views)
-10. [Grand Theft Auto VI](https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI) (109,088 views)
+1. [Bronson Reed](https://en.wikipedia.org/wiki/Bronson_Reed) (705,423 views)
+2. [Archaic smile](https://en.wikipedia.org/wiki/Archaic_smile) (262,694 views)
+3. [Ramayana: Part 1](https://en.wikipedia.org/wiki/Ramayana:_Part_1) (248,713 views)
+4. [.xxx](https://en.wikipedia.org/wiki/.xxx) (237,541 views)
+5. [P. J. Gallagher (comedian)](https://en.wikipedia.org/wiki/P._J._Gallagher_(comedian)) (156,034 views)
+6. [Elizabeth Holmes](https://en.wikipedia.org/wiki/Elizabeth_Holmes) (147,420 views)
+7. [Survivor Series: WarGames (2026)](https://en.wikipedia.org/wiki/Survivor_Series:_WarGames_(2026)) (142,922 views)
+8. [List of highest-grossing Indian films](https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films) (140,754 views)
+9. [Jess Wilson](https://en.wikipedia.org/wiki/Jess_Wilson) (140,649 views)
+10. [Deaths in 2026](https://en.wikipedia.org/wiki/Deaths_in_2026) (132,283 views)
 
 <!-- NEWS:END -->
 
