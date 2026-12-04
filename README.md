@@ -8,31 +8,31 @@ Every morning a GitHub Action collects the stories that are blowing up worldwide
 Each day gets its own file in the [`news/`](news) folder, and the latest list is shown below.
 
 <!-- NEWS:START -->
-## Viral news for 2026-12-03
+## Viral news for 2026-12-04
 
 ### Top headlines worldwide
-1. [Supreme Court appears skeptical that bans on AR-15 rifles are constitutional](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVHNWWDhJenFCSjlZbWFqeEVmN29hdVdrQXpFUWZCT0RqaGw5ZkpVaFhVNFo3dGVQODlxbUs0YjF0cUtoLWtQRVFENENpbjBKcDQtcHVYYXkxelFHRV9BcFdpQlJlUGF6aERGUTJFNXpydmZXaXB3U2JLVnBsXzczX00yOGptUzVjS0RENEdZRTZIbEVWbWYySmZ2QXJTcll1WEZ0TzRoQnJZTGdBVEY3V3owYzhnQUxVSEc2M0NNbll6Vlk?oc=5) (The Washington Post)
-2. [Court Overturns Decision to Delay Execution of Nidal Hasan, Fort Hood Shooter](https://news.google.com/rss/articles/CBMikgFBVV95cUxNMi16cDhPOGxvOU5MRE1lcXIzU1dDamNsQlpiZnBWZzVoSUotS2lLeFRqNzYzUC05UWJMT01tWHV2SWVnM1RQRW1QVVQ4Qml6TnlPLWlZU1JURHppTU1XdlNmR0dMdFpJaWFnS3F0WkE1bnN6bTNyUG9RYUE1dlA0X0trbDQ4MFlyS3Q5c3cwYVFtUQ?oc=5) (The New York Times)
-3. [L3Harris refuses to turn over logs from November ground stop issue, US says](https://news.google.com/rss/articles/CBMizAFBVV95cUxOWFI5alFFcUl0eWE4dXZReXRtUHBueVRxakVIN25jVVZXOW5LV0lKRmJIZU05RFRCUTAtM0VSQ2kwTWFBNi13RnhIMXNTVVdkTThyNmRYd3JGaHUyZDRraWNyaE9jX2xCNy1SRFc4NHhXbnA3a09KbVlraTJnRHgwRHJ4SnJPOGVLblRZZmNUeUR6dGpaY3pERlRyY1BGOVlJbUNRY19YU0Z1Zmg5SWgzbjdUQUpULVJDdTVfakl4TG9YamZ0S0szYlJQRVg?oc=5) (Reuters)
-4. [German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9meThBYm1lUk16b3haRUlkNEV1UmlVbHBBNzM4aWVQUmVzRl9zWTZUMHlXYXBaUWxqeVFYOTlIOGU1Q0xwOWVvRGxvN1dwOHlLbFVKcGNzVWR5cDg?oc=5) (BBC)
-5. [Photos: A deluge of rain triggers flooding and mudslides in Southern California : The Picture Show](https://news.google.com/rss/articles/CBMipgFBVV95cUxNRGtUNTR6MUZWRHE0VmVDSm5VU0M4VElMZVhsa0d1R2oxaEs4M1ZieUZseGl3UzdYeXZJU0dZU2p6eGFEU2dfVldaM3dYUTZEeEdSbXRhVmR4Xy1wckE1SnBaWllCdVJWZ3VjV1ZxQVVoTmdNbndFS01tRFplMkpuTXdyRnUzeDB6U19NQm9EajlpamdPeXlfWlN3bnVJaW5ERmF2dlFR?oc=5) (NPR)
-6. [Trump has asked allies about who could replace Hegseth at the Pentagon](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQN2x0cnNhM2hxUDZhUklFM3RIU18wQnpOdXFrbENjVngzdXJjbWk1aHFPc0lZYkZrQ01aWldoYTBRbzVjbU1ORDZTUGNmZU1BS1VFeEhfUkxLNzVmdnlCOW52dkM3aEg4TTNRa0VwclJHdUlDTmVsakItM25kdkdwbWlvSHBXNVJFNFk2QmpyNzN5NmY5RW1wOUw5ZS1BUDNMMk95Tm5vS1ZqWXRQUVc0NXZuZlV0WDlvVVFFYXhWUkp3Zw?oc=5) (The Washington Post)
-7. [Bernie Sanders declares AI ‘national emergency’ in US Senate speech](https://news.google.com/rss/articles/CBMinwFBVV95cUxOVmdUeDF1MDR1aU05VGNsQnJiOGJmRzVuNlF6LWs2LVpFZUJzX3pUNHd5dlVWNUZ2dWcyUEJCTXdyYUtVNmtVN21uSUZPYjFwLWE1YmdRYWtqMkNWWGpWR2lYazhWRjNna1BBQUVmcS1OekEzd3ZRWG80RF9EdnFPQkpUbFdYUWxDcXM2UjAyNGdrWk9MaVRad0dtWUN0bDg?oc=5) (The Guardian)
-8. [Trump’s ICE hiring surge came with steep cuts to officer training, watchdog finds](https://news.google.com/rss/articles/CBMivAFBVV95cUxQTHdUQk93T0NFU25iUEVUbFg0ZGZPLXE3YnJwWkxUWFNqLWJtYzJ2TEVETTJlNzFvY1h3OGliTDJTdkRPeW92TnJKbFJDcUM1azJrUjlmNDJWZjJha2JCYnVyZ0pVWWlmYzZXSGNNWkJoc2lRdEhVYUVYS2lKUWJMOXJWZG5BWWtlR2dUQndrMkd5cWx0QTZFV0JHWEd2M21VQVdWOW1KTkw3TVVNb2lNRHJkdWRJRHo4WWVTaQ?oc=5) (AP News)
-9. [Ukraine war briefing: Third tanker of Russian diesel allowed under Trump deal shifts away from US](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZEtwSEJkQ3lZWEFDR1VGNXRFdUx6MFlKRGpiS1RxckNiZS04dnFmSnF2bVhZeU1GcEViQ2xyeVV4TFNZYk5pYzlZYUc4SGZMTER4Q05RUWZJRTV3ZTdlVk1RSjVSNkhHTFZIZ1hkZXY0RjBBb0c3QTFfLXVKUE42ZzBZR2t3MExVdHZUdmQwSHRCd25JSlpoTTNsUDJyamo5NGtVaVpvamlWSzRhZGVjMUQwV2laNmFCaGxHLTdXOVp3dXdaSTZOTEdzMlcyV1lFMWdPVXNiak9WZw?oc=5) (The Guardian)
-10. [Trump Calls Schumer, Hinting at Possible Deals in New Congress](https://news.google.com/rss/articles/CBMie0FVX3lxTE4xUEpwOHhfVjAyNHhQeUJaNkxXUjZnODlERDV0N3hpUmt1aFkyVnRaTXhMWm9GV1RjSjVDcEFBOVVRVjJNQllBSnJFdzB3T2hBZnd4d3ZOa1hWaXZwMktfc2Zzd2xwc05NX01yV19yMndxNVlBUGVtTWtMNA?oc=5) (The New York Times)
+1. [Democrats Reach 260 House Seats as Jake Johnson Wins Minnesota Recount](https://news.google.com/rss/articles/CBMiogFBVV95cUxNTDRvLWlvejllVkhLWENFVU5yejZzd1BrZU1nQXdJbDl1ZGlXeXlNbG1aaTEtVkFVdDBGZDBOa3lSS3BwNVdUVEZERk5BRk1YSEVVeUQzWk1xU3FlTGg4UWZDTTdiWkNST19UUllObkQtaW55aVZPMjVFYm04aklFbkdLaGdMSkNZV1NjMEQ3SFJIQkJocl9USGM0NHgwWWNPVUE?oc=5) (The New York Times)
+2. [Supreme Court rules against parent challenging state vaccine laws on religious grounds](https://news.google.com/rss/articles/CBMihwFBVV95cUxNRW9Hb1FOZkpuWFA1YzZwZmZQc1NjcjBkTkpRR2oxS050X3A2bFEzREFBR01BcU5KZzVELWwxc1ZRX0g3a2JJakRIZHJaNWpCUlJFbUs0dVBFOFNCMVBmOG92ZjkwTWlBWlozUTJHanAtTjNYdGNrUTZWSXVVNmpNX3cyZ1IzRFk?oc=5) (NPR)
+3. [Trump signs Baaja energy permitting bill into law despite environmental concerns](https://news.google.com/rss/articles/CBMieEFVX3lxTE1SdFJ4OEZnZ0x3eTFoNGx5endnNXJvN2l0Vjk0QkVDal9XZmJtdXl1dXpuTU5wVktkUUc0U1F0WFF3VWhuYXZiS2FkeHRyX1JzUnR2WkxEQTNCU1hPd05rUElJT256V0RsX3pTM19zM2I1ZGRCWXpSVA?oc=5) (The Guardian)
+4. [Army prepares for firing squad execution of Nidal Hasan as he makes a final Supreme Court appeal](https://news.google.com/rss/articles/CBMipwFBVV95cUxNcWg0WGx0c2xhRmQ4WDN6b3p6MEh0NkIyYU80WjZoZ3U1SlQyT3V6Y0FSdEx3MHVJREFodGN3ZzUwRjBHSEVJVnRYNFBnb2lOUThFV1RVLV9aUG5HQVV5b1FPZTBZOXBjOG1QVEhETEpzZHhQeW8yWmxCSW5hbTZRY3JQWVV2NzVLOGV5RTkyMnotNjc5ZGloTlZlWV9WYVlwRno0bHgxbw?oc=5) (AP News)
+5. [Judge pauses Washington state ban on transgender sports](https://news.google.com/rss/articles/CBMirwFBVV95cUxOZWpJaDNUX19BRUprQUFCdmtUMUxyX01pWXozMTBlRUxEdmRMSGRTTmFXbFJvN3pDOEFEdXppWUdwMUdNandhbUFLLWlzcEEwd0NvY3VNOXpUQ3dVWDNpZ1V4QUQwSVE5STRxT0djVmhhSkdtT3FqQmc3NzJXX0d2TjF5YVg2LUFmZk9FNTdSckE5SjhXUnJ1R1BDWmNtMFRNcUFWSXdCclJyXzJzMVFB?oc=5) (NBC News)
+6. [Trump issues 63 pardons and commutations, White House says](https://news.google.com/rss/articles/CBMipAFBVV95cUxQSUs1WXhLZm9MQk1aM3Bhel84TWlDb1ZOdDVZY2U4TzFqblZUYlR6cjVMNmFyQnlJY1AwYnZ1UEF6UmdLTUtwcDBkS1VQTmR4c01jZGVETTZKNzJrYWpYQkdsUTl4dk9qM0t0QjBNTldYM3g5VFFkbW12dGFjUF9rMnFocXJSdmFCOVE5eUhCUUJQS1E5bG1adUZWVFI4SW5kM2RpetIBqgFBVV95cUxOZWRoWTdGNVJpel9sdG5wYUc2NXlMQmpCRWR2UjB4UWxldUJHdWF1WEZoSURnSTBWbGI4WUVYdk1lTEptR2xWNklyQjlHbC1DRkY5X1ZfS3kxd1ZHS0dveUZIWHhYRHpUdWxESTRHZV8xYjdqUDJqYkJGdDBWcHRkUEVnREdmcWdQb1VGdnVqUHRZNlM0aXRUWm1WOFA4YmFJRVZ3Nm55aGpidw?oc=5) (Al Jazeera)
+7. [3 takeaways from Nvidia CEO Jensen Huang's Senate testimony](https://news.google.com/rss/articles/CBMinAFBVV95cUxOY2lqc0prS05VRDNEdGk0djBrU3puSnFVM2RkX1FHeWVpYlFvODRoZHNCbDlJNno1dDRaM3Jjak1BMU5YYzJNZjBjZEhBTFM4MXpBU3lEeVJGSmpIS3d5TUlGdEE1VjRIcTVVZ25iZWJHQUNTelhHNFBEek1UazFvTkpkZWgxdkxQRkRkeE9YWEppWWlsTjktd1c4YWPSAaIBQVVfeXFMTWpfd05tYU8yX0ZrX0VVVUl5TGV5V05kc0o0ZHRFejVxNGlsNjQ2bUVsZFNpc3lxS0FHVUx3dGM0YmxKVnBFYkZhZXpCTDNXNmkxdWJtREgzOXZZcXd2Z2NFUk1rUlpHMXdBVHFPdjJvUENUOFJhSm5xc0xRRHQ0V1NxVElkVGxxOG9sdXJGYTUzWkctSElHeXBabnF4Yi0yTFNn?oc=5) (PBS)
+8. [Judge orders ICE to release Princeton Ph.D. student with pending asylum claim](https://news.google.com/rss/articles/CBMitgFBVV95cUxOTktyRmtmV21zRllNWEk2c3dpWVNJSlZ5YWpuTFZjaDBjNTE2VHRFcGZNT0lmbVE1NWxBeE85eVAyY21QWWlKXzRRZ0VhT0hJTUxoc0M5YUhJRVNRMUtMVmhsczhJcHEwQ0NTX084bEVaSFo1RmlrRjgwZFhYU1gzbHlMeWZadVZNMTJyZGV2TVBzS3ZqVTllcVpDUjBDWWtVS20tYnVJOXNwSTVKY1JCVm44enhodw?oc=5) (NBC News)
+9. [Oregon Supreme Court upholds most of Measure 114 gun law](https://news.google.com/rss/articles/CBMikgFBVV95cUxPOV8wMGNQMVcwN0FRRV9TTG51YTlfU0plaEFubGZpbGNsZFh4ZDVuMUFaQV84ZDRRYWVaWTdveFY5a19YVnEtMkIxWWsxcHlRSlNmZlhzUXcwOW5NMHduSDJ3YktXYVpHU2NVS3EzR1J0V1FGdEZGZ2R0VHhBRXJGNWNIYjU5MlRjaTA4bDZ5Z2hxQQ?oc=5) (Oregon Public Broadcasting - OPB)
+10. [Moscow warns of reciprocal action unless US frees Russian reporter](https://news.google.com/rss/articles/CBMirgFBVV95cUxPTElfRkVJT0g3Y1BuaUNDU3MxSlEtcUg4ZGdVM3NVMnlUTTZyQXd6dTA2emNhQXJvQ2Jna3VVTW5EdFpOTlFhMmRuVFMxYUwwQ2NUQTBjSlhBVVFUOVNqQlNYUzhnYXdnQzI5Q3VkeHBCZVhmUFFXQnN4Y2J6ck9NSFdYeEQ4amkwcmpyamJYYU5MUkV4R3RXeU9VX1NWRmlnS0dkUTRnRk5VLWhRNlHSAbMBQVVfeXFMT21xNVJVZjBzUGhLRnJoV243ZVFrV3hCNkplUndQaEtLdHk4NXQtUmRqX2FnSld3R000WF9MdkVjZmNTRmVqSE9iYjZSdHJBb1RpN19leFFFd0pHYmppbjR0RV8yUXIwa2k2czdHZnlCSllqTGs3cFRkaUJMVW1CNzNXOWcxUDRnZG9heENqTk1rXzNleGlDRTYzVHpqalczYUw0bHNScWtpbHlmRmJrRWtDd3c?oc=5) (Al Jazeera)
 
 ### What the world was reading on Wikipedia yesterday
-1. [Warren Buffett](https://en.wikipedia.org/wiki/Warren_Buffett) (1,903,088 views)
-2. [Michael Caine](https://en.wikipedia.org/wiki/Michael_Caine) (1,542,466 views)
-3. [Shakira Caine](https://en.wikipedia.org/wiki/Shakira_Caine) (565,097 views)
-4. [Michael Caine filmography](https://en.wikipedia.org/wiki/Michael_Caine_filmography) (301,516 views)
-5. [.xxx](https://en.wikipedia.org/wiki/.xxx) (254,564 views)
-6. [Susan Buffett](https://en.wikipedia.org/wiki/Susan_Buffett) (244,405 views)
-7. [Patricia Haines](https://en.wikipedia.org/wiki/Patricia_Haines) (228,938 views)
-8. [Howard Graham Buffett](https://en.wikipedia.org/wiki/Howard_Graham_Buffett) (198,497 views)
-9. [Berkshire Hathaway](https://en.wikipedia.org/wiki/Berkshire_Hathaway) (184,857 views)
-10. [Deaths in 2026](https://en.wikipedia.org/wiki/Deaths_in_2026) (170,921 views)
+1. [Warren Buffett](https://en.wikipedia.org/wiki/Warren_Buffett) (468,121 views)
+2. [Michael Caine](https://en.wikipedia.org/wiki/Michael_Caine) (392,694 views)
+3. [Prairie madness](https://en.wikipedia.org/wiki/Prairie_madness) (352,365 views)
+4. [Chi McBride](https://en.wikipedia.org/wiki/Chi_McBride) (351,483 views)
+5. [Shakira Caine](https://en.wikipedia.org/wiki/Shakira_Caine) (170,634 views)
+6. [Jensen Huang](https://en.wikipedia.org/wiki/Jensen_Huang) (170,058 views)
+7. [.xxx](https://en.wikipedia.org/wiki/.xxx) (165,671 views)
+8. [Deaths in 2026](https://en.wikipedia.org/wiki/Deaths_in_2026) (151,730 views)
+9. [Ramayana: Part 1](https://en.wikipedia.org/wiki/Ramayana:_Part_1) (116,215 views)
+10. [List of highest-grossing Indian films](https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films) (103,731 views)
 
 <!-- NEWS:END -->
 
