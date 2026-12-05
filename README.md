@@ -8,31 +8,31 @@ Every morning a GitHub Action collects the stories that are blowing up worldwide
 Each day gets its own file in the [`news/`](news) folder, and the latest list is shown below.
 
 <!-- NEWS:START -->
-## Viral news for 2026-12-04
+## Viral news for 2026-12-05
 
 ### Top headlines worldwide
-1. [Democrats Reach 260 House Seats as Jake Johnson Wins Minnesota Recount](https://news.google.com/rss/articles/CBMiogFBVV95cUxNTDRvLWlvejllVkhLWENFVU5yejZzd1BrZU1nQXdJbDl1ZGlXeXlNbG1aaTEtVkFVdDBGZDBOa3lSS3BwNVdUVEZERk5BRk1YSEVVeUQzWk1xU3FlTGg4UWZDTTdiWkNST19UUllObkQtaW55aVZPMjVFYm04aklFbkdLaGdMSkNZV1NjMEQ3SFJIQkJocl9USGM0NHgwWWNPVUE?oc=5) (The New York Times)
-2. [Supreme Court rules against parent challenging state vaccine laws on religious grounds](https://news.google.com/rss/articles/CBMihwFBVV95cUxNRW9Hb1FOZkpuWFA1YzZwZmZQc1NjcjBkTkpRR2oxS050X3A2bFEzREFBR01BcU5KZzVELWwxc1ZRX0g3a2JJakRIZHJaNWpCUlJFbUs0dVBFOFNCMVBmOG92ZjkwTWlBWlozUTJHanAtTjNYdGNrUTZWSXVVNmpNX3cyZ1IzRFk?oc=5) (NPR)
-3. [Trump signs Baaja energy permitting bill into law despite environmental concerns](https://news.google.com/rss/articles/CBMieEFVX3lxTE1SdFJ4OEZnZ0x3eTFoNGx5endnNXJvN2l0Vjk0QkVDal9XZmJtdXl1dXpuTU5wVktkUUc0U1F0WFF3VWhuYXZiS2FkeHRyX1JzUnR2WkxEQTNCU1hPd05rUElJT256V0RsX3pTM19zM2I1ZGRCWXpSVA?oc=5) (The Guardian)
-4. [Army prepares for firing squad execution of Nidal Hasan as he makes a final Supreme Court appeal](https://news.google.com/rss/articles/CBMipwFBVV95cUxNcWg0WGx0c2xhRmQ4WDN6b3p6MEh0NkIyYU80WjZoZ3U1SlQyT3V6Y0FSdEx3MHVJREFodGN3ZzUwRjBHSEVJVnRYNFBnb2lOUThFV1RVLV9aUG5HQVV5b1FPZTBZOXBjOG1QVEhETEpzZHhQeW8yWmxCSW5hbTZRY3JQWVV2NzVLOGV5RTkyMnotNjc5ZGloTlZlWV9WYVlwRno0bHgxbw?oc=5) (AP News)
-5. [Judge pauses Washington state ban on transgender sports](https://news.google.com/rss/articles/CBMirwFBVV95cUxOZWpJaDNUX19BRUprQUFCdmtUMUxyX01pWXozMTBlRUxEdmRMSGRTTmFXbFJvN3pDOEFEdXppWUdwMUdNandhbUFLLWlzcEEwd0NvY3VNOXpUQ3dVWDNpZ1V4QUQwSVE5STRxT0djVmhhSkdtT3FqQmc3NzJXX0d2TjF5YVg2LUFmZk9FNTdSckE5SjhXUnJ1R1BDWmNtMFRNcUFWSXdCclJyXzJzMVFB?oc=5) (NBC News)
-6. [Trump issues 63 pardons and commutations, White House says](https://news.google.com/rss/articles/CBMipAFBVV95cUxQSUs1WXhLZm9MQk1aM3Bhel84TWlDb1ZOdDVZY2U4TzFqblZUYlR6cjVMNmFyQnlJY1AwYnZ1UEF6UmdLTUtwcDBkS1VQTmR4c01jZGVETTZKNzJrYWpYQkdsUTl4dk9qM0t0QjBNTldYM3g5VFFkbW12dGFjUF9rMnFocXJSdmFCOVE5eUhCUUJQS1E5bG1adUZWVFI4SW5kM2RpetIBqgFBVV95cUxOZWRoWTdGNVJpel9sdG5wYUc2NXlMQmpCRWR2UjB4UWxldUJHdWF1WEZoSURnSTBWbGI4WUVYdk1lTEptR2xWNklyQjlHbC1DRkY5X1ZfS3kxd1ZHS0dveUZIWHhYRHpUdWxESTRHZV8xYjdqUDJqYkJGdDBWcHRkUEVnREdmcWdQb1VGdnVqUHRZNlM0aXRUWm1WOFA4YmFJRVZ3Nm55aGpidw?oc=5) (Al Jazeera)
-7. [3 takeaways from Nvidia CEO Jensen Huang's Senate testimony](https://news.google.com/rss/articles/CBMinAFBVV95cUxOY2lqc0prS05VRDNEdGk0djBrU3puSnFVM2RkX1FHeWVpYlFvODRoZHNCbDlJNno1dDRaM3Jjak1BMU5YYzJNZjBjZEhBTFM4MXpBU3lEeVJGSmpIS3d5TUlGdEE1VjRIcTVVZ25iZWJHQUNTelhHNFBEek1UazFvTkpkZWgxdkxQRkRkeE9YWEppWWlsTjktd1c4YWPSAaIBQVVfeXFMTWpfd05tYU8yX0ZrX0VVVUl5TGV5V05kc0o0ZHRFejVxNGlsNjQ2bUVsZFNpc3lxS0FHVUx3dGM0YmxKVnBFYkZhZXpCTDNXNmkxdWJtREgzOXZZcXd2Z2NFUk1rUlpHMXdBVHFPdjJvUENUOFJhSm5xc0xRRHQ0V1NxVElkVGxxOG9sdXJGYTUzWkctSElHeXBabnF4Yi0yTFNn?oc=5) (PBS)
-8. [Judge orders ICE to release Princeton Ph.D. student with pending asylum claim](https://news.google.com/rss/articles/CBMitgFBVV95cUxOTktyRmtmV21zRllNWEk2c3dpWVNJSlZ5YWpuTFZjaDBjNTE2VHRFcGZNT0lmbVE1NWxBeE85eVAyY21QWWlKXzRRZ0VhT0hJTUxoc0M5YUhJRVNRMUtMVmhsczhJcHEwQ0NTX084bEVaSFo1RmlrRjgwZFhYU1gzbHlMeWZadVZNMTJyZGV2TVBzS3ZqVTllcVpDUjBDWWtVS20tYnVJOXNwSTVKY1JCVm44enhodw?oc=5) (NBC News)
-9. [Oregon Supreme Court upholds most of Measure 114 gun law](https://news.google.com/rss/articles/CBMikgFBVV95cUxPOV8wMGNQMVcwN0FRRV9TTG51YTlfU0plaEFubGZpbGNsZFh4ZDVuMUFaQV84ZDRRYWVaWTdveFY5a19YVnEtMkIxWWsxcHlRSlNmZlhzUXcwOW5NMHduSDJ3YktXYVpHU2NVS3EzR1J0V1FGdEZGZ2R0VHhBRXJGNWNIYjU5MlRjaTA4bDZ5Z2hxQQ?oc=5) (Oregon Public Broadcasting - OPB)
-10. [Moscow warns of reciprocal action unless US frees Russian reporter](https://news.google.com/rss/articles/CBMirgFBVV95cUxPTElfRkVJT0g3Y1BuaUNDU3MxSlEtcUg4ZGdVM3NVMnlUTTZyQXd6dTA2emNhQXJvQ2Jna3VVTW5EdFpOTlFhMmRuVFMxYUwwQ2NUQTBjSlhBVVFUOVNqQlNYUzhnYXdnQzI5Q3VkeHBCZVhmUFFXQnN4Y2J6ck9NSFdYeEQ4amkwcmpyamJYYU5MUkV4R3RXeU9VX1NWRmlnS0dkUTRnRk5VLWhRNlHSAbMBQVVfeXFMT21xNVJVZjBzUGhLRnJoV243ZVFrV3hCNkplUndQaEtLdHk4NXQtUmRqX2FnSld3R000WF9MdkVjZmNTRmVqSE9iYjZSdHJBb1RpN19leFFFd0pHYmppbjR0RV8yUXIwa2k2czdHZnlCSllqTGs3cFRkaUJMVW1CNzNXOWcxUDRnZG9heENqTk1rXzNleGlDRTYzVHpqalczYUw0bHNScWtpbHlmRmJrRWtDd3c?oc=5) (Al Jazeera)
+1. [Trump Chooses Michael Waltz to Be White House Press Secretary](https://news.google.com/rss/articles/CBMioAFBVV95cUxOeVRDWlJFOXRxR3lFT2JPNXRTeDkwMHJfWFJKS3YwQnY1SVFDeFFKZkllUXllbmVDeUF0LWNHRUNoalZJOTdfN0Z4OXdNNHdMZS1lTTNSZ1NPRXlyeUJTemNjWEhqQWlMMEdacjBUNHFtME1IRndGUVRYYVFxRFR6cHNvcUdKOWRXRnAxRUFlZTc2d1pZbElVeE1zSFRzM0Ut?oc=5) (The New York Times)
+2. [US F-16 pilot in good condition after fighter downed near Iran, US military says](https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5) (Reuters)
+3. [President Trump renames California national forest after John Wayne](https://news.google.com/rss/articles/CBMid0FVX3lxTE5iRHBrWW56LUFERW9aci1oVUxUTllLZGZjc2RSSk1WdmJIdWZ0VlRScXpGbXVoM2Q2eDRjVFJrbmY1ODlTX3FBTG1fQm1hMElBVmpPUjBvTlRWY2VSeE1Ya0VYUE5kRzctR0IycDBUWWxvR0lrT0xn?oc=5) (CNN)
+4. [John Bolton, Trump's ex-national security adviser, is sentenced in classified docs case](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeFBYdjJHc3o4VHV5cTc5cjlITlBIZ2pQanAxV1J2Z2F2QUR0Z0RfYl9XWnlYVFcyS1E5ZllRNXpPU2tsd0tkdUxYUFlQU01xV1ZvN2VORGc5djdTelRQVWprLW9wRU8wWlBvSHZMelV2ajRTeF8zNEtGSXVONl8tMG9sX1pnSTZiVTMwWW02NU1NZHVZYlFRRXRwOG4ySTB5X0JTTUFmX1NqME5tb1FVaDZZLUd0YnBCbUVlUVNDNWNlVXplMUJOUQ?oc=5) (NPR)
+5. [Supreme Court won’t halt firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood](https://news.google.com/rss/articles/CBMiugFBVV95cUxNOU1OU213cGJwWXdycFBsT1R6VXcwR0paX2Zza0J2c3Q1d2RxSVA5M2ptMWJidDlJNmlqTnRwQjZ6QjJpMGNwN0oxTm5aQ0VTWkZsMC0xaWN2X2QwWi1OQlFhNE9ycmI2dWluQWQxMkozNGFjZDBVZjczOFlhbzlMVlFXUEQ2Y1kzblhRUVpsblltX3l4RVdILTNEMl96Z1F2OTcxcWlSUHA4OUt3Q3laMlU1clBnaXRySGc?oc=5) (AP News)
+6. [Brooklyn chef brutally beaten in subway assault dies](https://news.google.com/rss/articles/CBMikAFBVV95cUxNNU5aS002NVQ1UWF3U2FFR2tqelQ2TDRYN3lpY3NYQTZYNEdyd2xkeFpJVDUwOFlNY3dwSkpfQlQ3U1ZSNGtnWmxKaWFkNGF6VDJSMWM4Z3VSRTFKSkNtY3BIcFhZb3dFZjBsUWVoMnh3TGpoM1FQamM2d0hWaVBFNlNXWHRsUE5CLWtfR2YtWFI?oc=5) (CBS News)
+7. [Person shot by ICE officer in Texas amid scrutiny of immigration enforcement](https://news.google.com/rss/articles/CBMidEFVX3lxTE51QThXN1QtUzB2LVpyakI3SDVmWG1lTzF3SEtSeE5UVU9pREpyYktoZXk4Uk4wNmIyN2dvRGU1bXdMcHB1YldYa25ZT1V4WG5Pb0doX1pTdG1qNmg0T3ZiM0U0Tmh1c0MwRGdzRmN3c1AxMGJE?oc=5) (The Guardian)
+8. [Judge allows Kennedy Center to close for renovations, calls Trump 'splenetic uncle at Thanksgiving dinner'](https://news.google.com/rss/articles/CBMirgFBVV95cUxQRDU5NHBUdHE0STByaHdkQktyenRKekZFZmFEWXBSVHNNc0VRajBKTXZWQ0xTUXdUdHV6YTFVTGhNaUg5SHFQLWF5bVJOTVdNazdYU19uOGVzMlRmaFcxYWQ1ZDRfcXAyWlRjR3loM3FCNDNBbFh5MUl1WXIybkJDaHR1Ti1pNkZEWmRPVU8zdUJkZmY5X3FaZDUyV2hQaGpGZURMOGFfVm5NWm5fb2c?oc=5) (Los Angeles Times)
+9. [Arrests made in Minneapolis shooting that killed off-duty Elko New Market police chief](https://news.google.com/rss/articles/CBMiygFBVV95cUxOdzlUYTBmVTFFWldlZnU5eFhNaERkYjlWbFcxcDFuMExvd2JmeEFjT2IycVFScXJXNkNDWG5CNU4xd0lrZjlxbGgtVG1MOXhoVV9DV3dLdzVvSU9oYlNHSkI4VHJDaklwWk51NnhSeHowUG13VzBseVZfdkp3aVN2Qkt1QUVVaHlaRUtkSE5nSnNiNV8waFNyMGhPZy12czdIc2xBbTVHRjdtelFNeDVmbXdSMkVweU55OF9RN0R0WHdZX0k1V25EcTZ3?oc=5) (5 EYEWITNESS NEWS)
+10. [Russia: At least 5 killed in nuclear research center blast. What really happened?](https://news.google.com/rss/articles/CBMingFBVV95cUxNMDk5S19QVjlZTzZuX3JreGVjajdKclc3UDZVb0pPLWt1LWF6UnVkR2E3MzJqTjNhWjdELWVSdjBxRFkxbHhodFVwVHZSbFFVQU82R3UwYlJELWNNYWwweC13WmVfYVd2M0x2LXFpVzlnMFlIdGtJRV9obHN2Z2thbkM0MEp0Wlpid29GaUYySjJBUGQza2xZUVpsdUVXUdIBngFBVV95cUxNQ0dMWUtlek9qZUl6cU0xSTQ2N2tBQ0MzeGRyWnEzcTdXSXlQcjFZSm5TWldxV3hEQmoxYVpqa2ljb1dVNTZEMDhWUTBiQ2IyWXNQRzUtbnpJR0RTSTEwSkpUWmNCYXByb0VuTENmSnBXMXIwMmtIMGlCcDdLdUp2NWdlbjZCTWFxdEZEbUw2czlIZGY2LW9tTGhSU2NOUQ?oc=5) (DW.com)
 
 ### What the world was reading on Wikipedia yesterday
-1. [Warren Buffett](https://en.wikipedia.org/wiki/Warren_Buffett) (468,121 views)
-2. [Michael Caine](https://en.wikipedia.org/wiki/Michael_Caine) (392,694 views)
-3. [Prairie madness](https://en.wikipedia.org/wiki/Prairie_madness) (352,365 views)
-4. [Chi McBride](https://en.wikipedia.org/wiki/Chi_McBride) (351,483 views)
-5. [Shakira Caine](https://en.wikipedia.org/wiki/Shakira_Caine) (170,634 views)
-6. [Jensen Huang](https://en.wikipedia.org/wiki/Jensen_Huang) (170,058 views)
-7. [.xxx](https://en.wikipedia.org/wiki/.xxx) (165,671 views)
-8. [Deaths in 2026](https://en.wikipedia.org/wiki/Deaths_in_2026) (151,730 views)
-9. [Ramayana: Part 1](https://en.wikipedia.org/wiki/Ramayana:_Part_1) (116,215 views)
-10. [List of highest-grossing Indian films](https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films) (103,731 views)
+1. [Warren Buffett](https://en.wikipedia.org/wiki/Warren_Buffett) (208,979 views)
+2. [Michael Caine](https://en.wikipedia.org/wiki/Michael_Caine) (208,019 views)
+3. [Jensen Huang](https://en.wikipedia.org/wiki/Jensen_Huang) (175,820 views)
+4. [Maatrubhumi: May War Rest in Peace](https://en.wikipedia.org/wiki/Maatrubhumi:_May_War_Rest_in_Peace) (162,602 views)
+5. [Deaths in 2026](https://en.wikipedia.org/wiki/Deaths_in_2026) (137,562 views)
+6. [Ramayana (2026 film)](https://en.wikipedia.org/wiki/Ramayana_(2026_film)) (107,289 views)
+7. [John Kennedy (Louisiana politician)](https://en.wikipedia.org/wiki/John_Kennedy_(Louisiana_politician)) (106,377 views)
+8. [.xxx](https://en.wikipedia.org/wiki/.xxx) (100,281 views)
+9. [Chi McBride](https://en.wikipedia.org/wiki/Chi_McBride) (95,361 views)
+10. [List of highest-grossing Indian films](https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films) (93,821 views)
 
 <!-- NEWS:END -->
 
