@@ -8,31 +8,31 @@ Every morning a GitHub Action collects the stories that are blowing up worldwide
 Each day gets its own file in the [`news/`](news) folder, and the latest list is shown below.
 
 <!-- NEWS:START -->
-## Viral news for 2026-12-07
+## Viral news for 2026-12-08
 
 ### Top headlines worldwide
-1. [What to know about Gadi Eisenkot, the former IDF general set to become Israel's next prime minister](https://news.google.com/rss/articles/CBMioAFBVV95cUxON0tWTUJWWllKalBiSjVjRjNraG5iejQwUjlXSFd4V2RvanotVjVkV2prSGxVVUVxWk9McFhyUmZ6c3NBd1BKcjFSVVVyWTVUcnd3Nk44OWpjVWNkY3hMeEVSS3hhNkFONDNiZDczMWhjZ1VSdEhxMl9qTnkxTVl0enJESFFCdUlXaTFxdTNic25TWFM2T2t5U2ZjNUwxWVVn0gGgAUFVX3lxTE0xa3FjN2pYem9UYmEycXg2ODhMNFRBUTlOeGtBcTBmaDRmUmlPLXJ1YW9tSDgzS3FDZi12U0w1djlIWGhURkNyZVdMdDFXM3BOYXRkOHpFbFpqMjV3eDBsaWJaNGJ2OWZjZ2ticTVOUV9RV2k3M212ei1kTi1yaHFnWEtTYWg1WkVadk5DRVBYUHpPLWtmajY4MHY0b3huLU0?oc=5) (DW.com)
-2. [Live Updates: Schumer Vows to Fight Trump, Expand Senate Majority Before Leaving Office](https://news.google.com/rss/articles/CBMic0FVX3lxTFB1dy1pTmpUVmN2S1BPLUJ0NXBzUDVMWUxYOFV3ZXdBaXFCb3E0dEthaG40dlpqbUhLRmR6MEVpOU1SbGJfYXE4c1dMd0R4S3hxejJINnJaYzduNzdSLXUtQ2R0dTQxWFhvMEs2akEwYWtyMHM?oc=5) (The New York Times)
-3. [Outrage grows over death of Brooklyn chef following subway attack](https://news.google.com/rss/articles/CBMipgFBVV95cUxQV3MwWnBVeUJPbXo5YmlOTXFDMk1IM2lhZVd1ZkZUSXU1S3dFVWs4OURwWE4wM0F1dkxjUkhWMGNxWkdFU2hmcF9rcmx2ZlhIUjhZZ1RSSDNXdGUyZkVyQ3VyV1FwN0FEU2RIT0xBWGxKcU94bUZVVUg3My0xOC1iT0tZNENUbDJ1b1pEb1BrZllRT2QxRzZmU0JsVVh6NFJjdDZScHJR?oc=5) (NBC News)
-4. [White House is using TikTok settlement money to pay for Trump’s DC construction projects](https://news.google.com/rss/articles/CBMimwFBVV95cUxPaVg5ZjMzeThENGNuYXlCdG9FNzFtRWp5amxvbXZ1WkdXUjJ6UmZpanhQc1BISVZkTFpNdjhFdWhNdnRYYTBiU3FtM3dmMDVZWC1HM3Jra2Y2SlVwalo3Y0pWN0psc2p4QWRPWDRHLUxCQ1gzc20xMGdPNjd1cU5qcjN1X29aSC1UZlVRbU1ZYk1ZRXlaSUNPSVpKbw?oc=5) (CNN)
-5. [GOP midterm losses mean new openings and risks for potential 2028 presidential candidates](https://news.google.com/rss/articles/CBMixgFBVV95cUxPcW5KMVJKOTBDdmZyaUdEejYyTEpnNFFyRjR0MUdDazJVRTBnYWxRZ1VwVUwxS05GUFlGN05EWFBtbUlONnVEaUVWakRKOVhJS0VPeHB5dlRmNTVkcnZrMGZtbjBwbU9jWFhUajZYQTMxWTV6QzM4dVdTOUF4LXpFWE85dkY1QVE5VTVycDN4bGpyazNhQWpNMTNRNy1ucVZRVjRIbGh3YnhMcnhfMzNTRHRnMEZRcnJneFk3MTFHU0dROGczcWfSAcsBQVVfeXFMTzFWeUVjb09tbWRMeW1xclVyV0pEWnhRdTlBbWExUTI5bE9JR0VfbWx6M0NQbWYwS2ZBVkh6aVhiSFdzc1JIb0NRbTBjTkt0cXlHWWwwRUNQbWdxcjFvLUYwWTdiTlVFcWlvUllOaUx4b0ZVOVpYbUhuWHVMYjFhY0JlVWRLYlZWM2IwTVM0eGo5ZkF2WjZOTW4xMXR0eXdUeUYzX0NVVEtDMTJHamhMU3FRN1BwYnBPYzc0c0dOR2lpQ1dyVDV5Z3g1ek0?oc=5) (PBS)
-6. [Fort Hood shooter executed and Sen. Chuck Schumer to retire in 2028: Weekend Rundown](https://news.google.com/rss/articles/CBMif0FVX3lxTE5DaVNNUDROWmt5Q29KMVB4T2tDbEItb2M0eVV2R041ZTd3TGJPQ0t1WlBEb25rZFFzSUtqWnJmOFkzekNxbVYweE11OHFybmRkS0E3MVNYSkRkN05QU295SzQ0RHUwS1JSUEpnNEdFRDEtR190U3RaNXpkRWFlYkE?oc=5) (NBC News)
-7. [Tornado injures at least 25 in Arkansas as dangerous storm system pushes across South](https://news.google.com/rss/articles/CBMijgFBVV95cUxPXzIxbUJqRlNXdkhaU2tUQk51dFFFbnJ4TXdVQUVobmFia0UyMkV0SnFrSzBNUDVtb2F3alB6ay1ueWQ4YjNORDZ3T2tXRmROa3V6T04tZHVmcEJvRld0N0ZDUFB5eHhabUc3aF9GR3FPeW9EZmd4LWxSVG15eGRmVjg1X2djVm5jSGduSUJB?oc=5) (AP News)
-8. [Fighter jet downed near Hormuz was 'friendly fire' incident, US military says](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YWDlMeUNTNlhEMnFTRFpadTIxdDBTamdTSlUzck5UQWNJTnU1cUVReXhXdG4zR1l5c1FTS0ZiQnY5STFLSGwtdDdjUlIyRWh0a2lQS3ROX1Q4blk?oc=5) (BBC)
-9. [Georgia school districts change schedule after storms move through](https://news.google.com/rss/articles/CBMixgFBVV95cUxNQWk0cDBMT0E4ME5QdWhWX215aFpFVE9kV3RxOEg4ZGl2bGxrTXp3NzRnclA0eFZOS1EyZU9LOGR3ZnBUOHpWQ0lReDF6WC1zQnMzWFk2aGVXdzBrTnBOV1ZIZUw3UFF2Y0JYdnFrT2xWYy1JRnZOY3FtRXBKTmFTNVNMWWY1YjU1Um82V0NqQTlhZXFEY0l4Z0FWam1lM3FyWXEzc3NsVXc0bW9MT2JVMjJLUi1FQ0JHenFOR1ZTTGdOSEVPNWfSAdoBQVVfeXFMTkNYTDFXbHM0aHoxSlRES1c2eVVEZ0JSNWNSaDZOZllhdkNlRmhtaElBNHVpUEZ2clE0alprZHBIUUp0XzJHeTZyVDZMY1FBd3UtNDhmeUJJaGFreExzNlUyWG12VUhSVFoyNk1aTjdLZGc1a3VULUNGb0NfUDROWDdkLU5uSlo2aTQtVElVaTIyMmNzTzRoS0xMSkt4Z2xxTEdIRDdtMlVQbURqUUhPNXQ3d2RMSE5Sb28xRVRuNlFFNWpXNDFGMWJDcFMwODM5bHQ1dWFZOUUyeEE?oc=5) (WSB-TV)
-10. [DOJ investigating Alice Huang for potential foreign agent violations, sources say](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd0laelRiamZqYnZqWVRJaEFmMW04TE5lT29EN3RlcVM0WnZJc1pGRlo0YTF0VlJhTGZrZFFmT2tobk5ER3d3b1IwSG9rUHVBUTVzZURnR3JXODgyS2JnTGJQdnpBODNqNXVaSktfOVlaV2dSbVk1a1hqTTZhVzEwNjV5ZkNYOWQ3eklXNXlTOTRsc1VTcnJjc1hhUUJENWl3YjZyQ3hxVWR3QQ?oc=5) (CBS News)
+1. [A 17-year-old is indicted on murder charges in the Chinese chef's NYC subway beating death](https://news.google.com/rss/articles/CBMiogFBVV95cUxPRWhZaDB6NTd6SGY3cy00Z2UtUVhJWjVBSEZIeUtkaUF6RTdSR0xFVTBhZllEMDhOeV9oX1djMTRHSDRoa3NKQjdTUml6bXU3WkNMZG13UmpORzRrd2g0SGxySlBpWFlqemRuVkpqdHpuOFVxNTdTVnlES2tMT0JFdG1zVDh5a25PVGZIejZTZGgya1JqVWR2MXBHSFZNTjFmbEE?oc=5) (AP News)
+2. [Hegseth says no budget deal means end of Ukraine aid, European troop withdrawals](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWkdEajE1UVk0M3dXWTI0djZrMTFNSnZqekF4cGY2bjZwZFdPaFpOUUR2ZlZiY09EeFJ5X2QyTDR0V2tRdng5N2hRcFcwaGx4NFp2SG5LcUtnRGs2TUk3enJNSlN1OHczbFRSYmtCS0VSUnI1Tmh0NWlBYkRCV1poZjF6VUJIZENBOHlaNjRTSEJQamd5SEtOTEdMSkY5aC1lMmhvU29oemVfc2h2bkV3RzJkbzllcHJDcjNlUU4taWx3UUx1MEF5SQ?oc=5) (Politico)
+3. [Schumer sets Democratic agenda: ‘Economic populism with a middle-American flavor’](https://news.google.com/rss/articles/CBMixwFBVV95cUxOdkdONDR3bnJFaFY4SXp0ZUZpaFg3RVRIYVZwel8tZlo4MDNRZ2lXYllWNWtubTdkTGVETEx2eVFUMXgzWFNzMEN2VUhpaWg0M2ZCME5vNEx5eVhHTEVGMmlSckFEV1dlYS1jWDlrNGFRX1o4WmhibS1xV3Z3ZTNpYlFnZGVCTzVLcGFvZ3k2a0RMV2hGcDBpSklVb0VZMC1VdVR1dTl5SklYUFpmX0F4a0tQbTZENnJJV1g2WUR0MWR0UHg3cWRN?oc=5) (The Washington Post)
+4. [Trump says he’s ‘entitled’ to use TikTok settlement money for triumphal arch](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVGEzaF95dlNmd2RVSUpLTW5RRmpIVlJOUUhRTDRFRUR5cnBsSHVjOTd0TXhaTXFVVVlpejlxTmZhNVAxS0otVVBfbmw5UmFXbDduNVBVLVZ0S2R0OUZ5SXJaaXhEaFY1ZHFCMkVxUEVOWWxPX0tIa3EtSFk4MG9FR05RTlVrSGJL0gGOAUFVX3lxTFBiVno3VWR3UnJ5ZURhYWdlMVJreGI4elptMEtWV2d4ejR1QjZyZHlDMDZuS19zbFhQTXNfUm80c3N1eUxnaWZDY1FXdjJPX3lwRWVSUHJFb2ZpaGdVd1AzYlYyUWtkeWpHLVRsMVE1YURpNHRuT3phai1uTlRSdGd4eW16YWQ2M2FhTDVrY3c?oc=5) (The Hill)
+5. [Congress is running out of time for a deal to avoid a government shutdown](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPakd5NnhNaDZSczJoc1V0ekNVZU5FMEJVX0hTTllFQ1lXamNqY3VhejhpaHVtS2tYdmJrZ2JNeW1VSkhXTG1jOWp0bFQ1ZEx3NEp1UWZKVmlpRzFRUXdtcXJ2cHZVZWRTLTFBbGl3M3RMSjZPMWVwR3BsTy1ESExCT0xEOTVSSld2MkZfbkREV1M5Z0FLN3BIaFJKVzRGazJic0Z4Ti1acFVoRHAyWkNjSUg3aDNnQUxLLTlZ?oc=5) (The Washington Post)
+6. [Tornado injures at least 25 in Arkansas as dangerous storm system pushes south](https://news.google.com/rss/articles/CBMivwFBVV95cUxPM3Y4UkZVVDdOSV9SVWFwaUEzbFgtOTE4Mm9ES3ZQS0k0cUIzaXRUUHBRbWNqcjEtSjJuOW9ldS1Jb1czRGZCcDR6ZUdmQUdTNjYzY0tJNk5heXdscFlxRU81N2ZzZnhZTk1OUC04dHY5ZWJqRlpLV09xSkFKX0tvbEx3alJnZ3c3WlQ1TkFzNFRSVjZiY1pBOU9XcHcyeEdoU25CNHFSRGRqVEd4Wl9sQzNsTTd1LTNCQXkzbWxXdw?oc=5) (NBC News)
+7. [Arkansas Supreme Court says 82 bar exam scores were improperly changed to passing](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTEM4dG9VNHpfak8za1pBNVpBMmtYMnd1cGhrNWs4RXNmMFJGODZjR3JZcW9VT2xsQWdYLXN1TUNiWDljNGVMYWE4eDJzeWtyVUtWbXd5YWhqZ1FmUUpaTFhKYzZ0R3pFZUdUX2RYUjBpOWJ1YXZVRVRUX09XdWhYM2N4QU5YLW1udkd2S2Z6dDlTZm9vRlB5WEFZX0pLSENneVIzRkY4bjlEclpXcWozOHNKZElTbjhMamNERktaV1E3Zw?oc=5) (KARK)
+8. [Republican senators turn their fury on Lutnick](https://news.google.com/rss/articles/CBMipwFBVV95cUxNcUdjTEFHemoyMGZhTEhLNnRmTVpDc0Eyc0hXdlBoTmFyRlQ4LURmRXBacExxc0gxUUl6Z1E2SGZJZVpQWlRLZlk3anp2ZlYyZkFTWDY2NVFFWFdzVER3aXFkR25KTW1tVEhYTjdHRjlFYmZwLXAyc3VSUkFiRmNXTUU2Y2daSTg1V1pqQnJKR2Q4UFFrRmF2NkZ2V0hIZzNsY2xiSXNsMA?oc=5) (Politico)
+9. [San Antonio man shot by ICE is intubated and sedated but expected to recover, his attorney says](https://news.google.com/rss/articles/CBMiugFBVV95cUxPLXpyS2l3TGt6OHFrbHF5M3ZkcDV0UmkyNl80RE1oN2hnMTlGdkdiZEtmREpDWTMtQm5JSmZBQUpHajlVSFlVU1dLc2FHdkZtbmlsUl9HZDF5UDM1dDZ2R2RHNXJwWFdkNHRpcGFFNHIySV9NbEFPZHJHWmhxYnFYZHVCdXV4MTdpZlNFelB4Vng5cTlhZ3A1NnJNY2E0Q0g5ZGdtR2dLVDRaM29LVGU4OW0xajVqQm5jNnc?oc=5) (NBC News)
+10. [New Mexico lawmakers call for Senate hearings on claims DEA let millions of fentanyl pills "walk"](https://news.google.com/rss/articles/CBMiekFVX3lxTE9nR0dFeXp0N3pRZ2dlS2pnNnBUYWJEZUlLb0g1bEdJbDlDRWFsbC1EWmJzUEFCWEVPdENiR1pUNzFWeksxVFl5N3hPaFlSdkEyWmJFcldzVFVTWWFTT2VYejhhYU1Tdm5HWVdveUJPVzFmc3VsWVBtLTVn?oc=5) (CBS News)
 
 ### What the world was reading on Wikipedia yesterday
-1. [Nidal Hasan](https://en.wikipedia.org/wiki/Nidal_Hasan) (454,166 views)
-2. [Marlyne Barrett](https://en.wikipedia.org/wiki/Marlyne_Barrett) (283,626 views)
-3. [Maatrubhumi: May War Rest in Peace](https://en.wikipedia.org/wiki/Maatrubhumi:_May_War_Rest_in_Peace) (175,025 views)
-4. [Eetha](https://en.wikipedia.org/wiki/Eetha) (166,816 views)
-5. [Ramayana (2026 film)](https://en.wikipedia.org/wiki/Ramayana_(2026_film)) (155,816 views)
-6. [Deaths in 2026](https://en.wikipedia.org/wiki/Deaths_in_2026) (139,218 views)
-7. [Amanda Seyfried](https://en.wikipedia.org/wiki/Amanda_Seyfried) (128,153 views)
-8. [2009 Fort Hood shooting](https://en.wikipedia.org/wiki/2009_Fort_Hood_shooting) (122,359 views)
-9. [Michael Caine](https://en.wikipedia.org/wiki/Michael_Caine) (108,787 views)
-10. [Scene (2026 film)](https://en.wikipedia.org/wiki/Scene_(2026_film)) (108,142 views)
+1. [Killing of Jacky Jie Cai Liang](https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang) (164,728 views)
+2. [Eetha](https://en.wikipedia.org/wiki/Eetha) (160,269 views)
+3. [Ramayana (2026 film)](https://en.wikipedia.org/wiki/Ramayana_(2026_film)) (146,048 views)
+4. [Deaths in 2026](https://en.wikipedia.org/wiki/Deaths_in_2026) (144,175 views)
+5. [Maatrubhumi: May War Rest in Peace](https://en.wikipedia.org/wiki/Maatrubhumi:_May_War_Rest_in_Peace) (141,419 views)
+6. [Nidal Hasan](https://en.wikipedia.org/wiki/Nidal_Hasan) (136,427 views)
+7. [.xxx](https://en.wikipedia.org/wiki/.xxx) (135,078 views)
+8. [Tommy DeVito (American football)](https://en.wikipedia.org/wiki/Tommy_DeVito_(American_football)) (134,079 views)
+9. [Kevin Godley](https://en.wikipedia.org/wiki/Kevin_Godley) (118,389 views)
+10. [List of highest-grossing Indian films](https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films) (101,499 views)
 
 <!-- NEWS:END -->
 
