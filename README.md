@@ -8,31 +8,22 @@ Every morning a GitHub Action collects the stories that are blowing up worldwide
 Each day gets its own file in the [`news/`](news) folder, and the latest list is shown below.
 
 <!-- NEWS:START -->
-## Viral news for 2026-12-09
+## Viral news for 2026-12-10
 
 ### Top headlines worldwide
-1. [Why AOC passed on a run for the White House](https://news.google.com/rss/articles/CBMidEFVX3lxTE8zV2lFRkRnRVBqa1VRSW1fMFFENW9VbV8xUWxrdjNkN2htMkQzY3Y2R0d0NnEyTW40dzVPYVBWQXVCdTZrRGQ0Q05NSXpPZW9QMDhEVjdTSTJQdldFanktUnZvM1pObmlZWUF5NkljUkZhcUdE?oc=5) (Axios)
-2. [Senate GOP debuts funding patch to scuttle House ‘jam’](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNUtvS1JkbkQ3OGdXQkFoM3M2QWJrY0ktQ0x2RzVBTXloTXpHYUJIejB0cUFWRWtfWFFxazVZdGU5Tl82UmtzUGNYNEVVNjh6a2oyb0lRR29Yb1ItSWVRZmR6enlxaldQaUhzeV9tLWZRdnhQS0tSOUF6bHM4ZVdsZnFmTTkxZnJESWZyZktmMllnRThxZW94NjlLT3hZbGhEeUlwY0s5WnJsOFpobVNpZjJpWGdqb2JXWl80?oc=5) (Politico)
-3. [ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing](https://news.google.com/rss/articles/CBMidEFVX3lxTE1qekNxQlduR0FFaXV6MTlqczV1UnAzMl9UWWluWkZ3ZGJqWDZRbEFva1FncXhXQ0QyLW5XWUdvbENILXJMWXFXMVVnMzBkUjZPRldERS1EQzYtNzVXTWh0dTQ4TWJQWVpySGNGTHV5eUtQV0NF0gF6QVVfeXFMUDVoRU9QSFhtRUI4ejc3X3h0V25FZ2lCYVdaeG1ySkhBRVdrT01Bc3ZDYTVFa2FBNWtfX0lYREdtVXQ4VTdiZmVVOHNNaEN2NElHcDJhWUtEbXA2Y05GX045VDI2SkdzeWlkY2FGTlRVeVh0aXpPUm5aUFE?oc=5) (CNBC)
-4. [Bessent says Iran's economy is collapsing as fresh sanctions target oil transport](https://news.google.com/rss/articles/CBMijAFBVV95cUxQUzU1QkpLWmhfNFNMSUl3QXhOdktjNHVWX2ZqZ3BlQmFxM3VzX3FQellUTWpaalJTZFoxcE4tR1Y5M3pGVTNDYmZXbkxOLXE0RUY3cTJLZWNoVHJBYko1dnJvMlBvOVVPWWNWTDlDc2ZlS0lPRXBiQ1o0T2RuQ3JhY1lqSlMwaXBwa2tJUg?oc=5) (Reuters)
-5. [NATO chief responds to Trump’s threat to pull troops from Europe and end Ukraine aid](https://news.google.com/rss/articles/CBMivAFBVV95cUxOSFh0TVJJSUJPZ1FUZ2t1NGJjZzFfMmtXWnNhekZRQ0JBaEFrc3l0bXNrNmNXV05VNnF4dXdIQ2E3eXlaVzNfTXJHYXgzYmRZRFJsZ2lXN2I2RnZ1V0FmSFBlRGJqeHJLTUpZbFVDMHphTGlVZXg3YTN6S3JUelE0SENKd0ZCNlBwbm1XTFVNZlpKcDJHZVVlWnBxT3F0bXJFc24wSWtGLVJ1aXZEUFloaTRBMDhIZG5jWEphOQ?oc=5) (The Independent)
-6. [Supreme Court heads toward possibly dismantling another federal voting law](https://news.google.com/rss/articles/CBMixgFBVV95cUxOWk4xVU4zY1NPMDNWejg2cEV0eUtGTUlYVjlyT1ZpZHNDaXQxdXI0bWFRZ0tyVE1pcC03ZWRDVXhyY24zUnc1R01Vd2t4bDNFcWQ3NzJNcXh5cFpDUzBuUTl1MVYwT1M3SHJXdWhUMEZzeXF2RWxCWC04ZjJ3TmNSbi1SQlo2bnZQc0hOS3FxM2ZraTBjMlFqSC1JbU41Z3dhdGl1dUF4YVFyMWZ2cXNxUnVjVVEtVTZiWEFpVldRZUtKUVlpNGc?oc=5) (NPR)
-7. [Why two teens charged with murder in NY subway beating may face very different fates](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nVXltWXdnZFFPOUlWS2ZlcDVqVzlXanZvUVlHMEpLVDFDN25vT3I5cDIzY3lJTFZ4djlULWJSV2EzWHJObXhMM0ZYXzJvSkZ5QjhGaHR5UmRkWTA?oc=5) (BBC)
-8. [NYC Mayor Zohran Mamdani wants to ‘tax the rich.’ Here’s how he would do it](https://news.google.com/rss/articles/CBMikwFBVV95cUxORFpaT2pSZDZBeGp0NjVLQ2pIRUFJOHdpMmsyRzhIeXF3T05Ya3k4TGw2VXN1SmF3TDdiY3hGTEJMbU1iVEg5S0tYNDhmSV9lcVZVWGdRYko3RGxfY0lzUk5qck5xYkZUWTI4cUdNRlpncS01amtqQnBSMWV1ZTR2MENlYWttUzdReDQ0SngyRjdvZk0?oc=5) (AP News)
-9. [Woman fatally shoots 2 girls who were fighting near a school in Ohio, police say](https://news.google.com/rss/articles/CBMimwFBVV95cUxNYXp0MldaWDFXb1JwYzlCOXFGTVA3YlQzc1hvOTlwQmxUcEU1VjUzQnFidi0zdDFVRjZSTnZDNy1pWmdVZnNZbmJQTHlQSXo5dExGRWppaHViLVFwRXE1dlVNbnFKalhrUzJIaWNMeU1mdGNFSlczSVplN0VDMjluNF96cjRlSkpLUW9Wa1N5dURuMGEtSjVjS3cySQ?oc=5) (NBC News)
-10. [Congress rejects Trump’s ‘Department of War’ rebrand in Pentagon policy bill](https://news.google.com/rss/articles/CBMixwFBVV95cUxOQnBFSDc5QUZCZnV3U2pQcEp6VEhqc3JiV2xvUFdGcDExNmtvV01qZzlPSHdzQ283SEJIRHFDeXJ4WDlkVldUbnFhZVB2bUh1eFd2dWRSNlVTdVVGbHNUaWdjaG5odlA5MGRfQWF5V1NtV0xPbmlpNWpXR3lraFM3bXNXMWZ1dVF4cWFsOFFzV2pHZHQtcTBxVFhzUmNZTzVjYzNYaTQ2NlFEVGo1eXgxZXM0SWw2YUxEMTVfV3NmTERvZGFwV0Vn?oc=5) (The Washington Post)
+1. [Shutdown looms as Senate plan stalls, even as House passes funding package](https://news.google.com/rss/articles/CBMitAFBVV95cUxNWlZRYUhHOEM4T0RUaC1ORmVXTFgxTjNBRkNSTjI5bDAzVXFlc3EwTnJ2UGlzYmhCNGtwUFJiMExTSC12RmVLaHlHT2QtVmpSZnlDSWFMWWVqMVExWW9yRld0Qnd1bU5kRm15Um1MTlVFemJOV1NHUWpQamF4YjZYWm9TdjJHUDZaQ0VXNW9MVS1NM2g4RFdpREc2dzRDUkJOZGw5QUFoNlhBWlhZZ1RrV3B6a3A?oc=5) (The Washington Post)
+2. [Trump Administration Strips American Bar Association’s Ability to Accredit Law Schools](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVkx0WUljMnk2TTNFdHNQWFl5cGNtNl9FV1BTMndxdmhzb2FuTlNHRG5DNW1ydklDTXRpUEhZWEVuTWNBMldILTlGV1o0OGVCejBraklNbVVZUU1WTnBCTXB2dGZrcnkxUXh6Z3RhM1psOTM5dWlGZklBLXdhell6NlRYOHNpdnNo?oc=5) (The New York Times)
+3. [House passes bill to limit stock trading by top government officials](https://news.google.com/rss/articles/CBMiowFBVV95cUxOcGJWOGozelNnZnU1Z3I0N0RWall2TThCWkhwZlBicmVDVHJvcXNZa19idEhHSWM2T0FocE11Vzhfd2FtdlJUMURFc1h6bG1NaG13VFZBaXktU0pKZVdreG9XWmpEVVlFZVFITlR6cTI3NlZqblYwSG5MMEZmb3V2Umh0eUUtaGQwcXNDaXB3eHQwbXdkWk91WTd2Mlo3LURVNzAw?oc=5) (The Guardian)
+4. [More sex abuse survivors sue groups for allegedly covering for César Chavez](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcFNtbUc4bllGN1VGVk1iY3ZtQ2lZZ1ZzSUZGU3dDcXhjclNjTVo1bHQ5cXZGamQ0dl9kRWtUZVlzNXVvaVlYYVlJQWpyT0lKTlFvd0d1Wi0xQ1p5Vmt6UDZaTHdXTlVLM290Y3V0U2J1a2I0T0VQeHR5bENBWkw3T3gydkVDaThpeVpHakRVOW91SEJjdEFhVkFmYnRrUlhqc0RBMmJPVHRqZw?oc=5) (AP News)
+5. [Israel's Eisenkot set to oust Netanyahu after sealing deal with religious party](https://news.google.com/rss/articles/CBMitgFBVV95cUxOU29ReEU0Mk1mV0NnQ0N6bFF0MHVXOG53N0lEYk5sUG5rN0pHV0JTaW5rNWVKNFJSUDUyeVlhQmdsRUFDT1FHdVBGLUtKRTFaUk10dlZjZHljdkpTU29nQ09sbjNlV1NnRzJVMHVwWEJLMnB4di0yMnNqVmhrTUkzWTNrd2NvaFFPNHkzRTlxUFZ3b3NpbWVzeXFkdVR4UnJkRllfUEdibm0xczhIZGNpcm4xbnZqQQ?oc=5) (Reuters)
+6. [Top Commander Pushed for More Planning in Secret Message Before War](https://news.google.com/rss/articles/CBMic0FVX3lxTE9Ibmg1YXpaS01aTFdCM21Dd1NUcjNhU0UyMkRaSnhidFk5WG1iWmlrWWFuU1dSSFE1eVZZUUp0YW9kMjUyc3ZudlBUbXloWkluay04aWFOZkNlZFJSZGJUSWxiY0E0d1R6QUQxa0VTOGNKLUU?oc=5) (The New York Times)
+7. [An Ohio mother has been charged in the fatal shooting of 2 girls who fought with her daughter](https://news.google.com/rss/articles/CBMingFBVV95cUxPYU40d0w3a2psWEFTdi1uRUtZd2hETTM1QmQwY09zNXVSTmhJa2dqUGZTSl85RWZ6RkZnX2ZpZkJ4ZWVNcWFxODhUdi1hOXZDVE9RZ21KdGp3V1I5c19Qa3FnVkdaZnRoN1JtQ1UxaU9Qc3VFc1hVWHNiUXFNS2s2RWdlYm1HXy1Saks3c3BTSVM0REhRTGFXQjlFcUpGQQ?oc=5) (AP News)
+8. [NYC subway attack suspect had previous assault, gun and burglary arrests, records show](https://news.google.com/rss/articles/CBMiekFVX3lxTFBmbWNET0lZZGZiQm1nQXhncGY0aHJnS3VpaWVaNEZObGZranctNTdvck5IYy00VXh1dzVMOFlJb0QtdXZVWjd6TVdYbGEyd3FfRXY4V1gxZ0x3enpzNDdSUkJJM0N3OGk3eDRxM1RZLVRJLVRRc0x0eGNR?oc=5) (CBS News)
+9. [House blocks latest Trump impeachment effort by Democratic Rep. Al Green](https://news.google.com/rss/articles/CBMib0FVX3lxTE1vOW5uRXR2ZWFuS3N0TDNxTlRkLWthTVozRU13aHJmaHBlNjF6dWo0LVZDVmwxYlExc29YdkRlZDJuN3BxN2JxNEhmNFYwejhwT3h2ZDZWQzFrX1RMelhRSU1qeWFocmN2Wm5nRTBObw?oc=5) (CBS News)
+10. [FBI Director Kash Patel makes rare, unannounced trip to Russia](https://news.google.com/rss/articles/CBMiuwFBVV95cUxORkQ3WDk2SE80S0tLQ19Md0xvWTZEQlQzbUJtVG12SVNXc3ktelR5eld3ZnJlbXlBY19OQzNRRi1BWWFmWjBIMzlOd0NtMXN4d25BbUFlUTlUemFTNXBxRWQ5STNQZkNHYTVLRXZOZC1xS3FpRmNlVVpNV0drd0d5MzZnanlndy1wVjZMNGRTZV8xZ1VuZlMyekRMODJ2YzA3MUVSVzFIZUJ2NXNCSV9CVGQwc3ZsSlBKc0hZ?oc=5) (The Washington Post)
 
 ### What the world was reading on Wikipedia yesterday
-1. [Primitive accumulation](https://en.wikipedia.org/wiki/Primitive_accumulation) (329,428 views)
-2. [Frank Miller](https://en.wikipedia.org/wiki/Frank_Miller) (233,380 views)
-3. [Killing of Jacky Jie Cai Liang](https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang) (185,803 views)
-4. [Alexandria Ocasio-Cortez](https://en.wikipedia.org/wiki/Alexandria_Ocasio-Cortez) (182,299 views)
-5. [.xxx](https://en.wikipedia.org/wiki/.xxx) (174,320 views)
-6. [Deaths in 2026](https://en.wikipedia.org/wiki/Deaths_in_2026) (146,353 views)
-7. [Ramayana (2026 film)](https://en.wikipedia.org/wiki/Ramayana_(2026_film)) (125,585 views)
-8. [Eetha](https://en.wikipedia.org/wiki/Eetha) (119,595 views)
-9. [Maatrubhumi: May War Rest in Peace](https://en.wikipedia.org/wiki/Maatrubhumi:_May_War_Rest_in_Peace) (117,620 views)
-10. [Avengers: Doomsday](https://en.wikipedia.org/wiki/Avengers:_Doomsday) (105,352 views)
+_Could not load Wikipedia stats today: HTTP Error 404: Not Found_
 
 <!-- NEWS:END -->
 
