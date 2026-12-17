@@ -8,31 +8,31 @@ Every morning a GitHub Action collects the stories that are blowing up worldwide
 Each day gets its own file in the [`news/`](news) folder, and the latest list is shown below.
 
 <!-- NEWS:START -->
-## Viral news for 2026-12-16
+## Viral news for 2026-12-17
 
 ### Top headlines worldwide
-1. [Border Patrol agent charged with murder in death of Alex Pretti in Minneapolis](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRGhKN0paWGhWOUR1Y0dkdW9QT3h3SUpwMVdfbENTVmF2SzNYWm5GckhJQk5FeW5HekN0RklqN3hNR1FjdUVQeHlnN084WTc3OWhkb2tnZ0Y2cXlCYVVfUlNPc1ZBMndTREtSTXRSOTJydjlwSGJNVWJCajl4OTdtVW9idzA2NzE2X2UwdENud3dWcm9LdktiY0xVN1BrdUJ3ZFpWNS1uT2dmWU9vRHc5SHRDLUdadll4MnBDbm10WDB6T0ZybUpMYg?oc=5) (The Washington Post)
-2. [Divisions over Ukraine overshadow Trump's G20 summit](https://news.google.com/rss/articles/CBMiW0FVX3lxTE0ydGNiYTBMQjJhcW5BdjVhSXdRM2VaOE9Jc2xkTVFjNzB6ZnBXbmtMRXBwdjV4Ql9JdXA5NTlrb3A5N01id0dMdkZoNDFpUjBGY0M0OTRWVFRfLW8?oc=5) (BBC)
-3. [Off-duty CBP officer feared for his and daughter's life before fatally shooting educator in San Francisco, police say](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcWNEUTJ6NDQtaUVEN1NuT1RJckstRlpjZ1JTTmxhRkxwZlhUZmVQM0lSYVd3ZmFlMWQ0YTV5RDNGRWUwSjZEVHl1RkpXTDVHTGZVZVR6WkpQRTFIOWdyTEU1S3I5eV9MMmtEUVNTLVZNcU94NUhzaDVMMHoyMmYxR2pPRV8zV1FRcGVGN3htWnhvRjZyTXJpNWtLTl8zRzlTU0tVUDhROGpsTms?oc=5) (CBS News)
-4. [EXCLUSIVE: Zelenskiy says he would be willing to step down if Russia ends the war](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdHFIRElraVBzOFRBeG5DNmdZNUZKeS1ScEhTaXB6N05lanN5ZXBncW52R1RoWTNOZmw0SUhDWEFSRUlHOHA3dk52NkRPYW5wUXVDSF9tcUx5XzNpd3FWTzF6M3kyQkdGYlpDNkNhTFRHSG1mNXlqRGQ5MmppaDAxbmZwTFpPRk9uYzgyTEJVTEVKM09JdE4yWnJyQWRLZUZ4NEU5bGVqVm9hQQ?oc=5) (Reuters)
-5. [Hundreds pray at the funeral for the man killed in Milwaukee mosque shooting](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUFVtTE1XbGVxcWRQMk1qNnh6cXJHU2lrQ2RDQnNLWEFJLVhfZ1k4bnJxbHZ4dV9PLTU1SU1ncUY5c0Zxa1ZNVzRWZXU3RFM2WGRrcTVOcF9kSmpDUGR3aXhNYlBRRnF1eWZBaEV6TFZRRUR5Y3FCbGJnaGdkcC00ZXZzb1JBMnJpOXcyN09YUDZIMU9jejFSVDZTNmRiVW9NenNSbUk4ZU5Gdw?oc=5) (AP News)
-6. [Before Judge Dismissed Charges, a Grand Jury Also Rejected Efforts to Indict Comey](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWjdoaVk1NUM0UTRtNlZfOUtQdGROMW83X1VvSnoyM2VFSlpfSnR0a2k1SGJQTm9aejk2VF9fb3dWRGdFaEhlTkQya1dPVlNsZXRiaXBzVmR4SllnUjNPVzJUQTVJREFPZ3gwVFkzZnlWaVJqZ3EzMFUwaW41QXFLZGdjS2dQTlhTQ3hN?oc=5) (The New York Times)
-7. [Pennsylvania Gov. Shapiro opts state into Trump’s scholarship plan](https://news.google.com/rss/articles/CBMirgFBVV95cUxOMlA3aG5VRFVFUUo3RWM1dS1RU0hMRGhyUWl5QUhYQmVUTWVyYTc4aElRRkV3LS0xVndSU2xhMXZGYmRzSFlnQmt6VmJxUkZoSHpkd3J6amtMbHQ4dW0wamwtZFowN0RtSUppZF9pX3FZZ0c5TXo4Szg1anhlWU1CSzJ4bDExX3ZQQmVFcEVVMFJqZGh1WHdadldiNG03WHA3UHgyVjdtMFNjcGQ2WlE?oc=5) (The Washington Post)
-8. [Arkansas Chief Justice Breaks Silence on Bar Exam-Rigging Scandal](https://news.google.com/rss/articles/CBMilAFBVV95cUxOVHViSXJJOUdYVGJ3bVpsVFo4VFc3c2JrTUlNd3gtOWY5aWRWb01kOUVRdG16elItM2dZd0hucUxyYW5yZ1E5OGJMWGRYQXNNb2RMbnRUTG80TEUyZERhT1pBcFlBRkJpM1lwTDZkNXpFM1JJckVvNmVILTVxX2JCVnZMRHNzMWMzR2NyRVVKN2QyVHFu?oc=5) (The New York Times)
-9. [Two LaGuardia airport controllers fired for leaving work early on night of deadly plane smash](https://news.google.com/rss/articles/CBMixAFBVV95cUxNOE1CX2ZwMXI2OWo2S3VtWUdDRWxMSUN5SHBFZVV6dmR3dU9QaEwwZ0VFUFdGeUZObzQxcmd1cXFyRlJYXzNZTnpyQUVoSjdhc25oTFMwZXgtaktUNUs3S3NMRkg5MmU2dGhFR0NaUDMyNlpYWHE4Wml6UWJ1TzBVblVkNE1WR2JaVGhTb1RUQmlXbFlvRGZjVGpiS3NHb210WG5EdTJLMWpDNE1CMHJGdFdWN0pORWtBTmtyWU1BeGlnRUYy?oc=5) (The Guardian)
-10. [As Vance weighs a 2028 run, it's Rubio generating G20 buzz](https://news.google.com/rss/articles/CBMiekFVX3lxTE9yU0hZQVN6V1BrcENjSmxNamd5WG5ZaDBFdUdVM3lfck5WdEczWktoWmhLc0kwaWNMZ01yR281OThXZzhoeFZ5clpiN0Z1Z2lSMmhOQjVqZXpBaDU5TV9uLThJVUo4bDJjOG9sQkplcElrWHlPNlg5RkJR?oc=5) (Politico)
+1. [Trump vetoes second Epstein transparency bill](https://news.google.com/rss/articles/CBMihAFBVV95cUxOaE9UWEFXZEVXaXRsRFh1SVllTDBodGdfaWlQREJIX1JfVEhZRnZTUXdOOXpTdlFCQm84eGl4MXV3al9zWTRBdS1JTzBKVXRLQlBMc2NBQnhwcV9KNTI1WWJ6X29meDkwTXFvRmlLQVBCc19tYTlrTmV0N1dFR2ZOYkdBTUY?oc=5) (NPR)
+2. [No Trump Official Has Faced the Grilling Lutnick Is About to Get](https://news.google.com/rss/articles/CBMihAFBVV95cUxNVEsyQ3FHczRTVTVNUkhKVWp1blM0MUdESE5SdGtxMTVJNWJLMV9WTXBub1hFMDdKQ1RMQndrQUVzZ2VlcmQwMmNpd1Bobk5Ia21EZEVuZjVuTWJ3ekc2QWQzb1g3TnFXRFRGN0JkcUUwUTdub25BSTRBeVlZU25QaXFhbFQ?oc=5) (The New York Times)
+3. [World Leaders Push Back on Trump Policies at G20 Summit](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU0hXMGtUX3R2RF85dTRSSEo2WjUtdkpJNVNSYWVBU2xGNVRWU3NKSV9jZW0xQTUwR2JWZTh5QjFOZlhqcGx5NjltdlNWcGdfbmpic3hqUEgtbnd0SzU4bm1CX2llNk1HRmFJZEd1SHNKR1d5R2xuMzAxenZxdUo4b0NrMU5JSFJx?oc=5) (The New York Times)
+4. ['I'm going to kill you!' Video showing Olivia Kim Quinn shooting sparks debate: Was it justified?](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQM2VtRzRsemIzT0hmY3RiMXE3YUZJQ0xUbUw1aDFyTGFtUFY4cTMxaUFFVFJ6b25JSEEzbWNfU1dlOVZSMnoyRGt4Vjg1eHhjTFdlSEJGQV9GLVpwbXlfMDJfTENmbXVKbkIwV1o4Q2piMG05SklDMnk0Y1kwQWNlcWQzcmFyNGU3RFpRVkptaEl6cURiSzJiMkZ1SU9fLWlKem1INWtYLUkweVlmRlY2a2E2eHNPZ1lFUXNid01jVFZDU093TUlYeTQ4N24ycUMyZ2xVVjJTcGdpYzBVUC1aWmN3?oc=5) (Los Angeles Times)
+5. [US immigration agent charged in Alex Pretti's death continues to avoid arrest](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KNlBxazZDWTBxcEFmNWg1M2l1djJEeUVYOTYzbGVuSFRJVW1ZSVVaQ1Y3MFlQNElXSk51dlNLUUhHcjFrbmRoVUMtVlViQS1zOTFVZzA1ejhuSDA?oc=5) (BBC)
+6. [Alaska Says Democrats Broke No Laws by Recruiting Second Dan Sullivan](https://news.google.com/rss/articles/CBMipAFBVV95cUxNY3g4eVVMa25vN2ZMMFVPcURDdExobDVxUldrSUNiU2FlM0dGMDUyTlN3b1hxTVhtSzhfelFoYVVLbEY1dVBXajc3ZkRTbjVmaFJjQ1Y1bXZJN3E5NXVwblpfcXNpMlE4WmhCMmlRSW5MVWdCZGFSWFlVUEtjNmVWQThjeEZPYjRNTGVtLUlhLXFabGEwMVN2UHZCVTllcWt2VnRvTA?oc=5) (The New York Times)
+7. [Speaker Johnson strikes last-minute deal with Democrats on US spy powers — as conservatives revolt](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jeVZPekI3akVkLWdwYnVxQ0VoU3ZSNFUzYjd4ZXZCMGh6LXNKX3FOdWdHNkcxVnNpaGJwODJ1bm5yRTA2UGZpRGphcEtTMXhBRDEweFlxUkxGbzdEbERkcjg3ZjZQUQ?oc=5) (CNN)
+8. [Congress Passes Sweeping Bill to Prevent Midair Collisions](https://news.google.com/rss/articles/CBMiggFBVV95cUxOVlRlZWttbTBlUmVnMk56WlpBdVF6X3dBZFhqZXZWRVdoWVVwYUV4blJaMWpfQVY4dVZ1SVJjbE5jcTFmNkpCRTluQWVORkpVN0JyU2JTVW1TRTRBXzRUZDVUaGpFMGJKc292QUhJbDNLMVZqTEg5TXAzX1dGVFNuVEJR?oc=5) (The New York Times)
+9. [Mamdani administration takes law-and-order tack in partnership with Trump justice officials](https://news.google.com/rss/articles/CBMikAFBVV95cUxPbjczWnRWOFVVZnl1V2lUTXJFYnI5b2dCWWpqRDhIdjRUZFpJdnRyeHNLaVlsYU1aaTVvQ0FPSlBEYzJnbEJ5cFExdkFybGlGR05nTDJ0TGJuenJoZ054XzNha1BQRXpuUERBNUR0R2dUNnNyblg5LS1aTm1VTGVIYm1jbUtsak1TUXFSX3ZyUFM?oc=5) (Politico)
+10. [Venezuelan shot by ICE sentenced to time served, faces deportation](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOWQtQzRiYWxmVWNXeVhncDRtcms2eXpqMG5tMEl3ZzJXNkVhMG5tUDY0MFpfNVFCWEM3Q1NBT1ZldUVKdGptUU9MZ2h5YlZmV1ZpWndHOEFRaWxkdVFmLTRfYi1feVY5TktKRXJaeFdaY1lZQkpfT2d5Tm5acU1kUlFwMnN4U3Y5dmhReUtBZ1dubFRYUENIM05keXcyNUpfTjhGLVJNMC1Jc2vSAbABQVVfeXFMTWl6T1dKMzludmwyU01BSi1pR0J1XzBLeDd1cm94cXViTktiQS1hOEotOFJ2T1VaWm5tVnhUendvLVpvSkJHUV9yRXdpQVZrUVU4STh6U3FySFVtU1lFeXJONTJDNUJRUXV5WU8wR2hiY1BGMGtzQzBNajRxdzV3YUZqa3I1VDZ3ZE5zaGdKZWM0OXBWLWRsVW5ISk5hdmdETlNEbnlGNlVLWHRhNjNZUVg?oc=5) (Al Jazeera)
 
 ### What the world was reading on Wikipedia yesterday
-1. [Avengers: Doomsday](https://en.wikipedia.org/wiki/Avengers:_Doomsday) (595,017 views)
-2. [Killing of JonBenét Ramsey](https://en.wikipedia.org/wiki/Killing_of_JonBenét_Ramsey) (238,596 views)
-3. [.xxx](https://en.wikipedia.org/wiki/.xxx) (175,968 views)
-4. [Deaths in 2026](https://en.wikipedia.org/wiki/Deaths_in_2026) (144,993 views)
-5. [The Lord of the Rings: The Hunt for Gollum](https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Hunt_for_Gollum) (140,450 views)
-6. [Killing of Jacky Jie Cai Liang](https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang) (133,012 views)
-7. [Jeff Bezos](https://en.wikipedia.org/wiki/Jeff_Bezos) (124,754 views)
-8. [Lee Majors](https://en.wikipedia.org/wiki/Lee_Majors) (121,015 views)
-9. [G20](https://en.wikipedia.org/wiki/G20) (114,516 views)
-10. [King (2026 film)](https://en.wikipedia.org/wiki/King_(2026_film)) (108,216 views)
+1. [Avengers: Doomsday](https://en.wikipedia.org/wiki/Avengers:_Doomsday) (1,499,071 views)
+2. [Ah Meng](https://en.wikipedia.org/wiki/Ah_Meng) (383,741 views)
+3. [.xxx](https://en.wikipedia.org/wiki/.xxx) (221,697 views)
+4. [Killing of JonBenét Ramsey](https://en.wikipedia.org/wiki/Killing_of_JonBenét_Ramsey) (210,496 views)
+5. [Dune: Part Three](https://en.wikipedia.org/wiki/Dune:_Part_Three) (188,172 views)
+6. [Anna's Archive](https://en.wikipedia.org/wiki/Anna's_Archive) (174,912 views)
+7. [Avengers: Secret Wars](https://en.wikipedia.org/wiki/Avengers:_Secret_Wars) (163,040 views)
+8. [Bucky Irving](https://en.wikipedia.org/wiki/Bucky_Irving) (160,013 views)
+9. [Deaths in 2026](https://en.wikipedia.org/wiki/Deaths_in_2026) (140,260 views)
+10. [Jeff Bezos](https://en.wikipedia.org/wiki/Jeff_Bezos) (97,143 views)
 
 <!-- NEWS:END -->
 
