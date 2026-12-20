@@ -8,31 +8,31 @@ Every morning a GitHub Action collects the stories that are blowing up worldwide
 Each day gets its own file in the [`news/`](news) folder, and the latest list is shown below.
 
 <!-- NEWS:START -->
-## Viral news for 2026-12-19
+## Viral news for 2026-12-20
 
 ### Top headlines worldwide
-1. [Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO](https://news.google.com/rss/articles/CBMirwFBVV95cUxPaWtlN1NXWjhtUVFUOUpmamFHSXV5LUpYZVB3RVQ3OFlaZl9JQW9FSnBoVTIwcC1MUVRLbGF3b2d6UDlhakE2bFVuanc0UDJmdjNWSUFTbWZGOTUtaElEYmh3YkNYWjlEb1JNdzVZaVlfMXE2VlpqRnRRaTRQMGNYYTdUZlZCTGctMm9uX0tDLXNlZG5OcjJZaFNaVjdvY1RJWkFlWWVWRFJyMGo4Q0ZN?oc=5) (Reuters)
-2. [Who is the Brooklyn judge who released a 15-year-old suspect in the Jacky Liang murder case?](https://news.google.com/rss/articles/CBMipAFBVV95cUxQYmtHeFcwcndlM1lGVVh0dG1oMTNiX2VzcnBWNVNTbGEyVDJPZmtkSy1MQzRhOVNYclBGTEtUMVhVLTVtbldJLWI4NHdQcFc0SWN4YWhOemZTamJ2eE9vLXZTMVpwaTR3SUhxODhqMkVUejBSNl9zc1J5MjZ4N1V6VWFNMURha053YWZpdTkwM1pPZHJ5djNULUpEZWduSURTVUFoMdIBqgFBVV95cUxQeUJubm9XTmVjRXNySHU5ckgxLV8xV0hhRlhlZ1hmSENuci1TQjZPdzJ5V24wVTg0cG53dWI3TUxsR0RIRlFGbXZZdHptQ19QaTRyV003djdlYU93eGxVcGxvZEdiYTlaanN1bExBZFFnRGdxampQcHRzUTkxNEQycUp5UFpZOHBhMXJsNFpVLVNWUFB0dkhXS2FnU2toOEFUY2FQZWVUc0NxUQ?oc=5) (Fox News)
-3. [Bessent seethes and makes a Mar-a-Lago visit after Lutnick blames him in Nvidia scandal](https://news.google.com/rss/articles/CBMif0FVX3lxTE1uUmd0VllNa0hxT014cDVhVFJ4SFdkQ3BLMzNtdEZFeHR3WVFCM2lWSDhFZkVRMkNwaGlUVXRmcGZFU2d0Ty00R01ZVVpTR3dQMHRlM1N2NkpJR3dTdkhIRU5MTWNVMEZFMC1vdjNST21wQ3pIMWNoZV9qeEFES3c?oc=5) (CNN)
-4. [Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea](https://news.google.com/rss/articles/CBMikwFBVV95cUxOa1FWc1Y0Uk5HRU5pdU91UUtzWW03RWxGeDJUdTNDVF9pSHlqclMwNnZMVzYzWmFUak1PWi1XTlNMV1hMYnZrRjJoSUxGVWVIMzM2S3RVNzlXam5zOEhrMzBoMlowZFlueDBzc2R1X25BVmI5LUVHenpNdGdBRVczdjJuU3d4M05PNXBfbXJxMnFYS3c?oc=5) (AP News)
-5. [Congress Defied Trump on Epstein Files Transparency Act Veto by a Historic Margin](https://news.google.com/rss/articles/CBMingFBVV95cUxPb3IzcXgwRXMyS2ozSVRBNXJOZzE0SWZVeEhKcnBNQ3Jtekk3d1JPUWRHSUpkUjhvSC03aTNrUmZVWW1Jbm5fRG5vV0w1ajBQV1ZkdG1IaVFGLVhld3ZTUnZzY3VfS2lmblh5djhDNk1Td0VWdkNBT2djU2pFRmZBd2ozRXU2enQ0UWVrZXRiejlxNEhNUUF5cVhnLTViQQ?oc=5) (The New York Times)
-6. [Soldier who wagered on Maduro raid acquitted on most charges](https://news.google.com/rss/articles/CBMijAFBVV95cUxNRWYyZGtNUkh5bGRBVzI0LU1UUktjSGdHMFk1WVdNSkdxdUFGazJvajd0Zk1iQ2N6N1FJZU5ieVFxYnpPdlo2Q2tFV0V5YnJEUXVkdVFXdkpWY1NmQXVMWjYyRXBpSGRsNUQ3MG14ZmpVVmJTRzFFZWFMcEYwSm5mTFN3VW93SjN4QWFsZg?oc=5) (Politico)
-7. [Chinese chef who was fatally beaten in NYC subway mourned as family man striving for American dream](https://news.google.com/rss/articles/CBMingFBVV95cUxOcXNYbFBwRVpmaUtlcVRoaWNwNzhnaFdTMzdBdFpWRkc5eFNjR25ZTXVMdjNVNE1HY2hKNFZZRWRKZTBtZWVZcVVIbEZTbU9FM0psUVNMNkxYbnNEb0dBNEJlbjBWOU1IX1BsUUFMR2RaTndXNFRHTVVETFJSVzFndmJmQk9jRkZNUnlHWjlwMDZINHpWSFptaE8yVkpNZw?oc=5) (AP News)
-8. [SFPD releases new details in off-duty federal officer’s fatal shooting of Olivia Kim Quinn](https://news.google.com/rss/articles/CBMidEFVX3lxTE16cUljTHdibVZhSnRUTDR2SlhPb0djekpDWWtTNE92aGpBcjFENkx1VG9rX2plT2J3bXpOalZ0T1VDUlB2cTdESThPRnYxN1JlVGdHU2s0LU1PREp1RDlESGlNd05WQUU1aUZWU0FVdGZxblBq?oc=5) (San Francisco Chronicle)
-9. [3 Kentucky inmates on work detail rescue family from burning home](https://news.google.com/rss/articles/CBMifkFVX3lxTE55cUE4SlNRUkpMYjY1LUczbWpPVzlPS0xPZzBzeHQzenZyeXpVZlBfbG9hMDVBeXJfRV9yOFV5ZkJkbV9NYTVvQXkzVUUxaU91RlJlcXllUUFFWUN4WjNQZEdJZDRkZk1QdWZUZTBDQkttRUVmZW5fQ1BtTVQxUQ?oc=5) (CBS News)
-10. [U.S. Sending Marines to Guantanamo Bay as Trump Hangs Military Threat Over Havana](https://news.google.com/rss/articles/CBMijgFBVV95cUxQOXp2R2RqTEh4dld4MEhxUnVGX3p6Z0RDOEt4T3d6QVlmRlJJTnBacThfMFQ2RC1Vc3FiVWZRQlpQeEJoU3VsTjFXRHpURW0yc3hDQTZhRTAzVlppdzlnT3hidl9nei0xTnRaZmFqVURrMmRtRWQ0OTN3d0RUaGlKNFd5d24ycG9KVTJOVDdB?oc=5) (WSJ)
+1. [JD Vance Is Jeered During Speech at Conservative Conference](https://news.google.com/rss/articles/CBMiowFBVV95cUxPVlltNjd1bG53T0JSRG9EbFJkRl9yQ3RSSzJhVVJqZUdlQlBERUtfa1lPUlNGTEhhV0dSa1FkTExpOFVqSHNqaWNmVndGR3J0RHFLRktzR2JKNXFnaGRQR202SkhRSXVKUUhwX1Z4U3ZnaHZtSVFBZmVXdU0zLU5HVm5DS1FZYmZ3aWxVUERlVmxxLUMzM20wYmNFbzVIeG5ONGww?oc=5) (The New York Times)
+2. [Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.](https://news.google.com/rss/articles/CBMijgFBVV95cUxNN2xtOWpKekNWbFhKcGVGXzNhZ0V2a3dPMzdMTVV4dVJ6TGdWcDRVVFB0VlFMejhMSjM0eGFHYU5QVC1jbS1falNiX0xCUmlaT3RNX0hncTdqNnkzT1ZBTXFteUdvcWF1OHZYRzhzUDk4emxEbm16WkNVSnhzUktGVVpmNGtDNGJmamZTMzVR?oc=5) (The New York Times)
+3. [A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know](https://news.google.com/rss/articles/CBMihAFBVV95cUxNZ0ZBWXNkci1KUy16dTFELUxXRndzSWJsZlBrWnhIQ2ZTU0V0d0RSZEdYQjZHeU1XNTBxYXdoWnVaYk5MWFhVaWxJc2c3UjBlTmIyT3BiVkU0bzNOejdadV85VkhPVWZ6ZWdFS015S29RS1hMdE1BVG5NeUhOSjhCcG16Rl8?oc=5) (NPR)
+4. [Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent](https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5) (Reuters)
+5. [Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise](https://news.google.com/rss/articles/CBMitAFBVV95cUxQbHJKaktsM2NJaGFzVXVTOUMwbGpVNXUxbnpWN1Z4UGtDeDRTVERSeGRsTmI2UzNMc05wMGRfR1cya3dCNU9mSHZQOFZiV2YzY2NaOE5YQWxSWU55U19jcktEQ1J4Q1ZRdldrTjZ1dE1OTWlyNUFvdDFtc054SzNzZDdna2E2bUkxcGpDV2s1ZFhYRkk3SS1GYnlOeENHb1dpbGlmb2M0WXFGUUFRVzdNOFJrME7SAboBQVVfeXFMT2FBNDBFT25IVnFYaEcya1NJV0h5Zkd2b05sYmo0WEx2QzM1Z0VhbDJidmtDU1AtQmRtQ0dRYV9jdGRHNzdsS3lob0Mya3gzU0RpT2pHcGNDeEZqTnp5VnZIV2d3UjBVZzFscFlaZG4xTXJZd3JiSnlmcXZCRmhlUmhLS2ZSOFpjVjQydzl6OS1DbnctY3EtaHdSbVJhekg3RVhRVS14Y0JXLWl0OTV2SnlFWHNEOUNFQkhB?oc=5) (Al Jazeera)
+6. [What the new Epstein files law does](https://news.google.com/rss/articles/CBMiowFBVV95cUxNMkRHems0RnhsU2VUUXQ3bmJqTmRmLXNKeDhhSU54WS1BQmk2SnRhRDEwSTU2aWUwWWU4VjdFRGRfeGwtOHpyb3BQYjl6Z2MyQmVHYXE1NTV5Njh1M0ViX1p0OHZmZHlDYkpGeGxqT2VTbVF4WHd0WGRoUWhlM01QSUVuajR0anRTbjdIbVRzQnRqd3BYZ3FFYXNSbzE1NVVySzJr?oc=5) (The Washington Post)
+7. [US strike on alleged drug boat kills four people in Caribbean](https://news.google.com/rss/articles/CBMingFBVV95cUxPSnNpSlFzTC1xUHZyNjRXYVg0WUJaMHI3WV93LTF4REEzai1vTGxRM2NQRk9Ja3VabDJfMWxvTU0wSnlQODZnTXZPNHJfYVpUbk1nemo4YkZxMEEwdUxIaXNVNVFaenZhN0tpNFJjWmFILXNYRTNsZUFIOWZKV3BfUnJZWkhOX0JMWWRCRG8zRDk5Wko2NlJmU2xwazdMUdIBowFBVV95cUxNN25qb3Y0cWhrVlI0MmdlZWJHaXl6UElvMEpaSnFOUXBJOUMxTVJqQUI2YURzSTFESVM3RDNfNzJVakNhZDlZYTlCcXphX1piWU42dDFYOWlwZmVTdkFWNG9FY3h3NVY4bkVvRWtmMmVwYlNoaWhEMlQzNVkwRkNGSTlxQlBiNVNNd0U2V3NRQklCN2FEcGtoZG52YmlZSlNDQklJ?oc=5) (Al Jazeera)
+8. [4 charged in deadly campsite shooting of Florida State student](https://news.google.com/rss/articles/CBMipAFBVV95cUxQTGFWMnZqUFhrNm1rRWlrR1BDdEl4Nzg2Yy14RWY0OXdOLVZxWGY4Vk42YV9zcG54VFNUcEE3NUdHTTRyWVFyTTFuNnFhd2EzdnZCS1NWUmZfQlpreEVKU2puUE5DVUctTmZTaWxBRWd0b0pPaFR0czM1blR4azVMc3ZmdnBLTm41dEl0eXIzRmZ6QllwVnJrcW9EbWk0SDlnVk5hTQ?oc=5) (NBC News)
+9. [ICE prepares for nationwide arrests of Somali refugees following Rubio directive](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNV1N0U3hsVUduX1p0TlRZOGtBaGNZdlExendEX0FGSjJzZlpZN2dUT0JRb0ZmbWNZTVNwTWF1eHlSN3Vla0gtRVJfNlhiZTBBTUFhV0E5aTI2QXhySDVrajFXaHNwOUtCRlhKQjZoSnkxX09FeWRxeFRfLV9ueUpnOUFhZTFSaG5FX2ZyZVgxdENXc01LY1QwREtQOVREeHlnODdaSV9qY3BpUm8?oc=5) (CBS News)
+10. [Senate sinks $1.15 trillion defense bill](https://news.google.com/rss/articles/CBMihwFBVV95cUxPVnFQd2ZBbEtaTlFjbmpyLXhGS0lHMV83Z0FIVTVaQ3JQS2VzakpRd3pSQnF6c1otNVRqUXVFWGJVcWMtOXhPM1dBVm1nRXRObmplckVWcE5nLVVnMld1cFlCZ2pJTVU2M256bW5PRlhpMjJVRTBNVjVQbGJTcmVfVEFnOHRUczTSAYwBQVVfeXFMTWFZcElmeDBmdW1fWHpFaFRuVmRvcVBNaXdsUUw5S016ZWtwZ2lSZDY3U1NwN1dlY19WMWRWYVJybzVZNFd4a3BwN1dMUldPUG9yd0JzcFRidmhvR0RidUdFTzBaZHZ4dE9GUkxKakU3ZDJLUUpac3o2MFNxVDVhXzhyZ3l6WUhLb3Z4d24?oc=5) (The Hill)
 
 ### What the world was reading on Wikipedia yesterday
-1. [Avengers: Doomsday](https://en.wikipedia.org/wiki/Avengers:_Doomsday) (1,372,452 views)
-2. [.xxx](https://en.wikipedia.org/wiki/.xxx) (314,966 views)
-3. [Dune: Part Three](https://en.wikipedia.org/wiki/Dune:_Part_Three) (294,002 views)
-4. [Avengers: Secret Wars](https://en.wikipedia.org/wiki/Avengers:_Secret_Wars) (262,411 views)
-5. [Killing of JonBenét Ramsey](https://en.wikipedia.org/wiki/Killing_of_JonBenét_Ramsey) (182,134 views)
-6. [XXX (film series)](https://en.wikipedia.org/wiki/XXX_(film_series)) (142,259 views)
-7. [Deaths in 2026](https://en.wikipedia.org/wiki/Deaths_in_2026) (137,205 views)
-8. [Harvest now, decrypt later](https://en.wikipedia.org/wiki/Harvest_now,_decrypt_later) (126,206 views)
-9. [Jeff Bezos](https://en.wikipedia.org/wiki/Jeff_Bezos) (118,402 views)
-10. [Luigi Mangione](https://en.wikipedia.org/wiki/Luigi_Mangione) (115,920 views)
+1. [Avengers: Doomsday](https://en.wikipedia.org/wiki/Avengers:_Doomsday) (1,142,950 views)
+2. [Dune: Part Three](https://en.wikipedia.org/wiki/Dune:_Part_Three) (329,988 views)
+3. [Going postal](https://en.wikipedia.org/wiki/Going_postal) (249,437 views)
+4. [Avengers: Secret Wars](https://en.wikipedia.org/wiki/Avengers:_Secret_Wars) (215,420 views)
+5. [Killing of JonBenét Ramsey](https://en.wikipedia.org/wiki/Killing_of_JonBenét_Ramsey) (172,326 views)
+6. [.xxx](https://en.wikipedia.org/wiki/.xxx) (172,127 views)
+7. [Luigi Mangione](https://en.wikipedia.org/wiki/Luigi_Mangione) (146,952 views)
+8. [Deaths in 2026](https://en.wikipedia.org/wiki/Deaths_in_2026) (131,531 views)
+9. [Tabby Stoecker](https://en.wikipedia.org/wiki/Tabby_Stoecker) (114,911 views)
+10. [XXXX (beer)](https://en.wikipedia.org/wiki/XXXX_(beer)) (109,111 views)
 
 <!-- NEWS:END -->
 
