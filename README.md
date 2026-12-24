@@ -8,31 +8,31 @@ Every morning a GitHub Action collects the stories that are blowing up worldwide
 Each day gets its own file in the [`news/`](news) folder, and the latest list is shown below.
 
 <!-- NEWS:START -->
-## Viral news for 2026-12-23
+## Viral news for 2026-12-24
 
 ### Top headlines worldwide
-1. [Legal Groups Demand Eric Trump’s Messages Over Controversial Red Cross Headquarters Sale](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSFlEWEhHdlR6LWlacDhxdHFKQjVENGRvTlJHRzlacUdQMDUzZmJua05lRmdlYUh1RnE4NFZCamRIbVF4X3Nob3ViRzhfVDdKb0pHOExYdnN1YnByb0VnbnBaNmVuUS1hbzNELVRRN0tBWFY5VUMway1NLU5vQ0NrcEJBc2x2cFo4U29qT2lMQUdiVFVjWXZpdnZ5SUs0LWlNRDNoYmUtT0tmTmtjUXl2WmRlY0d5SG1MaTJTWUZvenpoUFBsQnZTMFRST2lFUVluY1c5d3FZOS0?oc=5) (Forbes)
-2. [Former Oakland Mayor Sheng Thao Is Found Guilty of Corruption](https://news.google.com/rss/articles/CBMif0FVX3lxTFAzVlhINjI2cnI3eF9EendxN3B4cmRrMmw0UEtfck5uNFJRQXc1OUtDX29wS25XbGt3UmZTSUtqNGxfRWRZRGN0MTVMU3VDYk9qc0dzRWJsUkVOZG1IcjFHa05Od0UyQVpWVjlpajcwdXdXcmNQeTlWTzRYWG5LUHM?oc=5) (The New York Times)
-3. [Trump backs Israel against Hamas, expects Israeli pullback from Syria](https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2dqRmlUbzh4NGtxTjllM1ZWSV9xc2ZTN0FBVEJCb21BWWo5OGhsNFlRY1BYUjRnb0I4WlQtTEhSQ0hiNkUtZUc3S3hsaE0wbnNoTnRncXQySkt5alcwYzFwaFJpV2FWcEZ2NXBtcGtZMlRrNFdHT0FPcEhVQjZybUU5RGx2YnI0NHFNak8zNnYwVkxqUm1BSVNOeG9aTlB0aXNLdmFfZ1c2STZZVVQ0NkdpT3Q?oc=5) (Reuters)
-4. [Senate Democrats ask watchdog to probe the integrity of U.S. statistics under Trump](https://news.google.com/rss/articles/CBMikAFBVV95cUxPaGhPTlltS2l3MDVlaTZueUlUYl9WRzJ6ajZucGVEU1c3MnEwWER6YzNNb1kwcURqdmtZZ2dKSXNWaHlTYXZCVzRnQU9iV0ZfU3dRRVo4Y0hsY1ZJUDQwYWF5M3FLd1doY3FrM1ZKdXZ2dGRheERYdXJLdVpNQmlxUU04UURnaWhLTF9td2c4ZlI?oc=5) (NPR)
-5. [Storms in Texas leave at least 1 dead as severe weather arrives before busy holiday travel](https://news.google.com/rss/articles/CBMipAFBVV95cUxQZUhnZnk0V1BiN1hpSGk5blZkdEswcjRpRXlzdVNPMTVPUHNXR28zOExNREpUcU9iRzdHR1lCekMtQlpDMnV2R1VoTW1jWmVESlhfSjZxRjdVeEZ3NmFOLV94SmQtYUF3Mm1KZi1udDY4QnBiMHZJZjEzcVhOTWRhX08zbTJfeERWTW5wcHZhXzVaZ0lzdzBDSFVXLU8tcTJCTXkyWg?oc=5) (AP News)
-6. [US says all Somali refugees must leave by February 15 or face deportation](https://news.google.com/rss/articles/CBMitgFBVV95cUxNWEJ2OHRDNEgxOFlPZWpFd3ZzRHdEeVkyMzllM2NINFo2ZWVTM05ENEFjUkI0aF9lOExxSEJZSExSakxrbGdnVExvcW1fd2NxUjFLNDdVSExPNVFaMGxrcUxiVnlwUUVqWDhHSF9LLVptd1dWTm80STJqUUZDLVp0V0NSOXNLRnNvQ1drdEtRbndWTTJxQXl4WFdXdENkbk41S2RmZEVDdThYazV4QThqSXZmSkRZQdIBuwFBVV95cUxNODdrN1JpeUtLZ0Y5VFJFZGczeFFsSFFfTnRxbWN2cEo0TkR0ZzI3Zm9fdVd1UGZFOVl2MF83SmczTVRsM0xabTMzMWhxRFpqS2VkZ05LMDNrS2JjZ2Z2WGZFNGVnMERpMndDWlhDU1ZJdGlheHBHSmk4WVVUanJ1TTE0dVdfakRRRVZianluOG9iVVRSTm5wakdPZUR6OEFoT3RPQ1A4X3Q1Q3BlUGlZbzlRQlpFQThBd3Nz?oc=5) (Al Jazeera)
-7. [Raskin launches probe into Trump allies over ‘cottage industry of corruption’](https://news.google.com/rss/articles/CBMigAFBVV95cUxOZnR4ZTdPaFk1WFNNUmI1UVZjTU40RUZqQU9hdXlfVnhTVkNBUnhKaGNPUWRRTVJIQ1VYNWVSUlZZa1dNV3BpZWRoWU1yQU1qTTFRUjE2MDBlbWlGT0h1TzZiRE5ucldqZDQ3bVYxbTQ2bUZlMUxNX3lBUkdRd3J4SNIBhgFBVV95cUxOSVFHSlJrUmkxTjY5cVJFVS1XbzBPMDJuNTY4bUczQXRKSkVwSzQwY0RvTHlvemNhcGc3S2ZneGx0UGJwdjZWeWxOZUVscnI5dkVFdEJqQTB3N0NvcDFOZFREdEkyTFd6cGlDT2N6X0djQi1pUUxBNFJ6T2NLeDlnYVFLckw4UQ?oc=5) (The Hill)
-8. [Over Or Under? Setting The Snow Line For Twin Cities Suburbs](https://news.google.com/rss/articles/CBMilgFBVV95cUxON1BndHBlNDdwVjFWd05ta1ZHYXpTRDhMeW5vaUhMRk0zQzJzbXRST1Z0WmZJUjBXcVlNblFVT3BKb1E0VE5ZMEpFUmlhSXkzaDAxdUJSUXg2WUNBMElITkltLWZucjRBWmg2UGp5YndUcVR1OEtjZlpZLUZ2SUhXU0ZCWUVQTF95RWlUWUstYzZteDJ5RGfSAbIBQVVfeXFMTlZMWTllWUpZNWdCTUE2NE1vUUZ5R1NQcHAtVjhaWktkSzg3aHBkLW1XU0U3RGkxZmZJcXp3Y3hYLU15YnBlSVg4WVZHYXlocl84MEVTclpEWUwzSjBOUWtOUkMyQm1qeTUtaDhKZVVBYkIzUmpQR2RSSVNjWDhQei1HUWpxbXBZOTR5WGtVcXpMYWpRZTlIR21saWFHdnBBbGpwMFd2VEpPaDZwQlFHSmFyQQ?oc=5) (Patch)
-9. [How Zohran Mamdani dodged the first-year slide that sinks New York mayors](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRDhfUDlTMjlHZWlmSTJnMlBCNm5BUktGUmxhemRfekZHc05kc0ZmUjMwZDQ1RUlqOURNX2w5TmVMdWhuZmR3YmJlWmRIc1RERHVXTkFPRUhzNW1tU251bGtEbXhjTlYteUZYQklKMVZhc0NKSnNFZUl4NmZ4VWFOMHdidkhVcDhDcWp3eTBqSjNtQVBEUXdfNmJybHJpakJSSU5tODd0TUZ1S0RsblBvbmc5RWVkcmh5Zi1HRTJHQXI?oc=5) (Politico)
-10. [2 killed in U.S. strike on alleged drug trafficking boat in Caribbean, Pentagon says](https://news.google.com/rss/articles/CBMid0FVX3lxTE50Vy1VNmkxeDVfdkYtNG43NEMzVUZLcFRaUkI4QzA2RjJuMG8wemphQ0tzcGFYUVBDVGpsV0hCd1BQQ1ZnYThmVXFlMER2ZlFKTGF2dlcwWUt6a1FsVGU0SngweU1OZlowVkYyNTVwVHVCUHFTWTdr?oc=5) (CBS News)
+1. [Christmas Eve travelers can expect heavy rain and snow across the eastern US](https://news.google.com/rss/articles/CBMimwFBVV95cUxQMkZSN0pOaEVDelN3endpWGZRVjV3WlVneGg2N0REaUJzVDVsZDlrbFJxNE9rVGIwUC1SZno2VWM0RF9sNnk5RURqbTNlanQ2d0hTWVNpQWgxV0h5U0xOU19CLXZaS0g2WUlrRWhCREFIZnlnRDZ2VHlxdFoxM0VmUERVVDQ2b0FsRi1YSHg1dDJSb3NNZlQ0Wi1Gbw?oc=5) (AP News)
+2. [Pentagon deliberates Cuba military options as signs of action multiply](https://news.google.com/rss/articles/CBMijwFBVV95cUxPVVhldXpKT0RaVVZSLXhab1dZaFhfaEhwZ0p4UVN4VUpuSWJKakNYZU9hMkxZQ2xCVjVCYzhLbXBKSmVhNGxXdFNzbXRDaVFmbHF4eHQ5Y3RTV21YSU0zQWVFdW4zR3pSRkpMaUw0UVRNdnd0bjNtUjJnbUdINGtPd2JzTHRZeGZSYTFlaVZGNNIBlAFBVV95cUxQLTBObm81Ymk1eWJTQTNKbldqSDBSWHV3cTlNWHhyQmJ3MzBpRW5aQjN1cS1JbUtjRGdnd3VveXpuc2pnd214ZHFCQXZPNVhWc05VME15eFppbVJoVHRSYTRNM3paNjFJenRVaEJza3lPSFhLLVBaQ2VNOC1jemVTdTcyeWd1dnRMeEFnc0x0d1M4RkZv?oc=5) (The Hill)
+3. [Federal Judge Dismisses Lawsuit Over Florida’s Donation Of Land For Trump Presidential Library](https://news.google.com/rss/articles/CBMiywFBVV95cUxPYUp2aVlYVWNQMUJTOEVzalByaVRqWmk1enNtcUtleW9pdExfSDZLRkpkZEljWDVjLTJyUi1Rak1ZbExrRUN1MkVhaWZsTWFxaU5GU0U3V1o3VThXcTZHZ3NvRTJwUWpMYkxadTlCcVZXaFBnaDVUTDNaLWROWkdEZEZ5VFRlTmJKYzNfRXAySFBCR3ZFUzVPZlZLbHpTSTUyVEJOU05INEZhQlpkS3Myd25Ic3ViYjdiQ195S05oMHBMQWI4SnFEcTNyUQ?oc=5) (Forbes)
+4. [Ukrainians skeptical as U.S.-brokered Christmas ceasefire takes effect](https://news.google.com/rss/articles/CBMitgFBVV95cUxNM2JvQ3NfelBfT1pfSDJsdVRTNnZYM05ZRTNpUk9FMnlKRkxuZGRfX3NneXF3Z1JXVThnNWRyUEhVQ2VlSmtRdGY4ZC11eWlCM252ZVRhSjd5WDZJSnJBSUMxQ2hTeHZTMmo1QTcycXNOeDczeWwwUGRkVmlucDZrRjNMOWR5bEwxNTdwd05zUW5SLU5TbzZOT0pETGZzTldUNnhaRXhSOVktLTBvb1d1RHhmX3d0dw?oc=5) (NBC News)
+5. [Decades Apart, Dozens of Jane Does Tell the Same Fraternity Rape Stories](https://news.google.com/rss/articles/CBMihgFBVV95cUxNdXNJaXVsT3RraFFSb1ZEaFRHS2VXSWlKX0dnT2ZGRG5JQjhyd0d5UU5MOFpfWXN6N0Y1SzhaQ0RFUW43WktSSGw1cVk2YVB6TmVhQU1KaFR4bGNuZ0YxbWlla2c1RGkySFBSVmFqRHVHUlhXOEtBaV9BUGhRV3FKaURoQTdiUQ?oc=5) (The New York Times)
+6. [How much snow fell during the Wednesday, Dec. 23 winter storm in Minnesota?](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNX3ExTkN1MkE0THE5Ym9kblVsVEphdUFWbXVWWnNhYlNOYWdhc2pibDlZaGFTS25RWFpwd2hkR2ZEVG1KTVh2RzdGZ2d4Yl9jRWdQS0VUWFNoWG5sY19RWE8xNmo2YjVYenVmWVExU2JNd1pvdTNDSUxUMUF5MHZZSEl6ZnpjS0RVY1pUWlkxNFkyMWpFVHVIeldSMmdsSnFIbVBkT25USVdUUGRUdjNZSjhHaFJoQi1r?oc=5) (Bring Me The News)
+7. [UAE investors are pulling stake in Trump family-linked crypto firm](https://news.google.com/rss/articles/CBMipwFBVV95cUxOaUJPTzFDendYcXhucVFSMWFwQ09waU54clFkYWJDdzFGc1p2Qy1hWVlDakVBQk41Z0xtX0JmczF2Q0IwRkJaZVBVR2FRclVwMVhKcTJvaWhjX1Z4Q1Y4ZXRKWEctNktpdWRHdmdEZzZBcG0zTDl5Y1Y4X1RoMG1ueHYzMW9hN1Jzc2NpbnZSVWEtT1M0SzVDaHNuOHVBeEYwdzB6aFJ0bw?oc=5) (PBS)
+8. [The Catholic Church is moving on AI regulation. So are its top universities and hospitals.](https://news.google.com/rss/articles/CBMikAFBVV95cUxNbk5qMGo3aTFSY2NscTFKS3NtVEROWWlsWTZYdFNuTlZsSTJsLXBlR3FTZ0JRaDBnRmczVjVXblloSmNOOGZpaGlBQmV6NldLc2laM1lOM2FUZmp5N2pSYWtYSHowT2ZPaFpPNm5zTDYtd2FjZ1B1UGFhenBIeUxmZWtSRnB2M1lOQWVzRDRkaE4?oc=5) (Politico)
+9. [Trump signs first US farm bill since 2018 as growers struggle with high costs](https://news.google.com/rss/articles/CBMiowFBVV95cUxPeDVZVVBzbW5oZmR1d0RLVExBSDlhQ0ZESXlMYm1fMzQ3QWZKdWFSb3RaNjV2VWhMZnJ0a1o5Sjc4S0xhdnZob2RTYTkwNUYxdGx5cUdKeElUVjNhaVFRYUgyTEY4YzFqMmt1N3hyRWVsR3pJbnpHVWZTQXFGb1V3MzU5LXZZbEtEcWdlS3Q4a0w4UGFMR2ZNNkRnb0xtd1B3WnlF?oc=5) (Reuters)
+10. ['I don't know that we're going to be able to do it': Trump wavers on $25 million Red Cross HQ deal a top Democrat called 'basically stealing'](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQX0pRWndnQ3dTWUFqdURDNTEtZDkzUFpycENHMi1FdENoYm9NaE5hMC05SW5MM09SNzhXU2V6NG1qTHhZa2hxYW5vMWx5MmRyRnM2YXVRT2hwcFlhQU5nLWNITjhzX2cxVjRlc0lsV3RSdTNtaXV6eFFkcURUWDhlbzRSUUFldi1fVmY5M3lMMk5JNHdoVF9Hc0dHcklfRWdhcUt4SzRBemxOTWVTa3Q3NlZwTlRWQkRDX0daVi1ZaGdWQUE?oc=5) (Fortune)
 
 ### What the world was reading on Wikipedia yesterday
-1. [Avengers: Doomsday](https://en.wikipedia.org/wiki/Avengers:_Doomsday) (723,906 views)
-2. [Tommy DeVito (American football)](https://en.wikipedia.org/wiki/Tommy_DeVito_(American_football)) (241,253 views)
-3. [Dune: Part Three](https://en.wikipedia.org/wiki/Dune:_Part_Three) (230,553 views)
-4. [.xxx](https://en.wikipedia.org/wiki/.xxx) (203,577 views)
-5. [Frankie Valli](https://en.wikipedia.org/wiki/Frankie_Valli) (186,284 views)
-6. [The Legend of Zelda (film)](https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(film)) (183,252 views)
-7. [Richard Portnow](https://en.wikipedia.org/wiki/Richard_Portnow) (158,334 views)
-8. [Deaths in 2026](https://en.wikipedia.org/wiki/Deaths_in_2026) (146,975 views)
-9. [XXX: Return of Xander Cage](https://en.wikipedia.org/wiki/XXX:_Return_of_Xander_Cage) (138,081 views)
-10. [XXXX (beer)](https://en.wikipedia.org/wiki/XXXX_(beer)) (121,973 views)
+1. [Clint Eastwood](https://en.wikipedia.org/wiki/Clint_Eastwood) (4,144,898 views)
+2. [Clint Eastwood filmography](https://en.wikipedia.org/wiki/Clint_Eastwood_filmography) (643,320 views)
+3. [Avengers: Doomsday](https://en.wikipedia.org/wiki/Avengers:_Doomsday) (597,796 views)
+4. [.xxx](https://en.wikipedia.org/wiki/.xxx) (399,988 views)
+5. [Scott Eastwood](https://en.wikipedia.org/wiki/Scott_Eastwood) (350,912 views)
+6. [Sondra Locke](https://en.wikipedia.org/wiki/Sondra_Locke) (349,810 views)
+7. [Personal life of Clint Eastwood](https://en.wikipedia.org/wiki/Personal_life_of_Clint_Eastwood) (286,401 views)
+8. [Francesca Eastwood](https://en.wikipedia.org/wiki/Francesca_Eastwood) (228,492 views)
+9. [Frances Fisher](https://en.wikipedia.org/wiki/Frances_Fisher) (225,857 views)
+10. [Kyle Eastwood](https://en.wikipedia.org/wiki/Kyle_Eastwood) (203,809 views)
 
 <!-- NEWS:END -->
 
