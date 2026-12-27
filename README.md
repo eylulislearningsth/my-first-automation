@@ -8,31 +8,31 @@ Every morning a GitHub Action collects the stories that are blowing up worldwide
 Each day gets its own file in the [`news/`](news) folder, and the latest list is shown below.
 
 <!-- NEWS:START -->
-## Viral news for 2026-12-26
+## Viral news for 2026-12-27
 
 ### Top headlines worldwide
-1. [Russia attacks Kyiv after Christmas ceasefire, one person killed](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5) (Reuters)
-2. [Storms continue to disrupt travel as the holidays provide no break from winter's grasp](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUEVFN3l4blp6cllDX0JqOEYxRUdGbm9SdG96MHlfV3ZVek9aVlhCSzhaZnVNSXdUT3hFLTd6T0tOV1VTanNzZ0tEYk9PUWpLcGMwWTFLaENSd2kzZFQtSloyN200dlcyOUtIRnY1S0VtY2FMNmNjcjZZRDlrWDAtU214VWlsRjRFUmNqdl81Y25CN3h5blNkamRJNGpkR0NYNXpUbWRjUVhUY2NQYzV3dU9tMVVUUHJVUlhKYzBaYjlza3dHLV9ydFdB?oc=5) (NPR)
-3. [Trinidad and Tobago pulls diplomats from Cuba amid fears of US military intervention](https://news.google.com/rss/articles/CBMizwFBVV95cUxQUkJ3VmxrdDBoM2lnLU41MjdDSlhqRURnb19pQXU0SFNxamNJSmlnNWxJYWpQdUliTHFzaVZlaU1HVnlkb1RuOGw0LXZ0dmNjNU13TTd6eURiaDZDSG9YN21heXhSdWxLVDQtd3Z5OXBrYlh2RmZ6Sl9LMXNZbFlVdmtqbW5uaTFubzRTc0RZazJtSzVURU56ZU03eTFvaUVPbGpXWks5T3U5blRmbG9HeWJZTVZaeUpXX0hfSjFYVEZJXzVmZ0xsUXladmlmaDA?oc=5) (Politico)
-4. [“Disgusting” – Martina Navratilova Reacts To President Donald Trump’s Long Christmas Message](https://news.google.com/rss/articles/CBMipgFBVV95cUxNcml4d3ZSWGdpYk54M2RKTlNaNEY3aktJMUpuVVhVR0lpTVdJUGJBaE1ma0RPU1RSZm9WRm5yMFZCTzhrSVRNUk0waFlyaC11NmNuajduTTNYdUowVW9ONjNvU0VpaGlaNTJzRm5YaS1EV2Y0bV8zR0pqb29lS3VDS200VTBaOTM5OTdwSmRxLTRxVXlTd1hlYTd5b0NjOTJBZjJueGRn?oc=5) (Yahoo Sports)
-5. [US warship seen near Cuba after Trump’s latest threat: What we know so far](https://news.google.com/rss/articles/CBMitAFBVV95cUxPcUNiUkE4NVRVZXpHaXlHM204bGZ3SlFydlZ4Uld3eTF4elIwVUNMQnh4aW9QUVVZWXpZLWpTcmNjNXZnN0JFOXFNNzVSbTNZREI5V2ZSbFlCS2t0WEZUaVl4aVZpdTF0bTJaOVB2dTBhekVJajk3Yno0NW94Nnh4S2RhR1ZaeXBvSlE4Y1FxMndWakVNSEVIUExsZTk0dGN3THM0eURfMmhkaHdMaTBkbVM5dy3SAboBQVVfeXFMTl9TaHNHU0tBZjNOSXdRSEt6RFZrMDBISlF0dTBOXzJqb1lkazdFM1lGaFY2SjRFOVBIVEF5TVZnUWFZUG5nQ1ZVdTNwdEtwOTdMSmlEWTNkaDExUTNSTDN6ZkxnYzdfcHRfckJ1R0N5U05pRkVUNC15SzkyUXVJRTNFZzJ5QmloSWJPelhJT0EzdVJWdEgya3R6dXhfT0gtQUJCM0dQb1lkS203SHE3TE5Uejc1Q21sdzR3?oc=5) (Al Jazeera)
-6. [Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message](https://news.google.com/rss/articles/CBMisgFBVV95cUxQRW1qXzlXY2RNRS1HNmVJQmt2UWhTdTVOSTZlb1NWZzB3Y1BVT2pnQkdxYWtUcG1IZDgtQ2NxT0ljbDRGV2hKZ3FZcm5OQ18wYkZvVU53LUV3cjZyUU5iYWJMUE9UeFlWMFRyalUxS3IwczRTaTV2OTZlMEhCeHVJcGlJUWJ2VW9PQzd5SGlwcU5JUktlNHMtUnloY01TVVZ3a3VDb1FwbEwwNUxielk3eVNR?oc=5) (The Guardian)
-7. [Northern California storm impacts: More rain and snow expected to impact travel Saturday](https://news.google.com/rss/articles/CBMilAFBVV95cUxPa0VNUWxiZUpRZGxpZlljTG5DT1VlTlNqNmxQWkNZMmE4UnhVX1RfWFVqVnQ2UkdUdTktU0RGMUdUYTVVYnBQRnNWckM5ZEg2N1BLVlBVM1Fmd3hRY2huWEo0enBlS1JsX19sU1RoQjBpUnRKRVJrdHVMWVJjdVFjOWtOcHlvYnRUd2tNZFU1REQtc0RO?oc=5) (KCRA)
-8. [Christmas Day temperatures drop into the 40s and 50s across South Florida](https://news.google.com/rss/articles/CBMiigFBVV95cUxObFNCZUxNdktNVnEwRVpYM0d0bDJlRTFLOVdwRjcxVVRYMUJyeFk2ZXQ1WFBmZHVFTTg3VGdkNjNhMHV4MC1Gc1BURmMwNUlJT0EwSUlZWkx2SENVcWI1SEw0QThsYUIzYVJ5SlM2TDUxMk9SMnFLNXJKYU5VYy1CTnVpZ0xYQjM0WHc?oc=5) (WPBF)
-9. [Kwanzaa marks 60 years as Detroit and other cities plan public celebrations](https://news.google.com/rss/articles/CBMipwFBVV95cUxOOHRqUkdySEZrdlNqZ2RsUkxSc3N5bDZ2ZFhmdDNrTHVscXdCTU1EeUs4R1llR3B4bG1Lbnd1RkZYb2FrVlZXeDdfM1dPazZuR2QzeU44T3FIeHktX2QzS1JHWWdURU9SNE5GWjVWLVNPcWEyR1RCWDE1MWlDaFBMay1MaDdMYWJuVUl0dVRYeFZNZUd0ODAyOGxqZS1rRDBJczRZcTh6Zw?oc=5) (AP News)
-10. [Stolen tractor-trailer takes authorities on a high-speed multi-county chase in Tennessee](https://news.google.com/rss/articles/CBMingFBVV95cUxNSGJlM1lZNWlBZm5UVDl4c1F2T1o3SWtYSmN1UHFKMHQ4QWk5bHhob1pteW5jX3U0MFZUTUFneU4wajlYR0pNaGFHV0ZnNVV6bldCR2k3Tkp2eVpPMm1BVUZOQmVaV25UMFl0WkJ5WXBTQWZjRGZtSFE3VTNNZVRMN0djY0x1d3Zub2k2OGhzUnB5Qnp1WEt2UEthRzQ2QQ?oc=5) (NBC News)
+1. [Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle](https://news.google.com/rss/articles/CBMirwFBVV95cUxQUVlqQ2hpRkVJbkVxYnNUS0xuRjNHWXV4UExJMlN4V21LeEd4RXRFLWRVZGl3U3d5TzBmdXltd1RVbWRHVVItNklsWExxTVNoQTgtM3ZuekhrSDVqSWIxTTZRbjlPVmZ1MFc3SUFTckFCazQwUDRZRHVMVEtpWkc5NE5teEdGNEN5dXVVd1lMcV9OSnRDeVZtVjNLUXVtZ0FFU3h3ZDVCYVVleF9VMnBZ?oc=5) (NBC News)
+2. [Israeli military says it will strike Hezbollah in Bekaa after killing group's commander](https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5) (Reuters)
+3. [Nor’easter could disrupt travel as millions head home after Christmas](https://news.google.com/rss/articles/CBMiigFBVV95cUxNaERnSVFkcHRPdERXQll0Z3NHSjZpZm1aWFBSWW1scDA0Q2ZSQnl0TUJjbHZ0LVlWQVlRVlNjWGlQWWZLejhnLWJuMXBoeTl5LVMyRjFJQnZVVWNFRWlfUDdMLXVNczBmMmxBTUszSDBQNXZKWnA5S1paQW5JenRUbmttNWZ2dFdRc1E?oc=5) (NPR)
+4. [Netanyahu rallies thousands against Israel’s new government in Tel Aviv](https://news.google.com/rss/articles/CBMisgFBVV95cUxNZTVQWC1COGdnN1dWV1hNVFpfWWdTUDBrM04xV2k5QVB4Y0p2VWV5bkVGUS1tRjlSR0t3MTlITElFVm1RWkkyb0tDa1FvbFVVN3ktNjdMeUFPREJOTEN5d1NjYzNfTmJ0SVhXbXJxUG5ZYk5nR0dXTlZtdGRtaGNja3N6S3ZfWTRVMHdjRTk1dE53ZnpRUXdGZGl1MnNxZ0o0UW56bVpYNDhQd18xNWozaVh30gG3AUFVX3lxTE5HclM4YUZIdmFYdjlBdzM3X25Mbmc0Z0VVeGNZUE45QlItVVdsZmRuT0l3UlNCbEM3VlY5ak9JZGk1VmhHcGtMSTlRdlJOdjhlY0ZkbTd3dDBjcEV5QmFBNjNVQUg2aDBkVERLLXRkVVR6NHVuY05KdkRRNjVaSXliTEkxeGtLdHVyYnN0Zm1FVmpNb1FDdXJWOU5BVzFvWlFhV3BueF9OMFVXZTVzSU1uZXhWQk9wRQ?oc=5) (Al Jazeera)
+5. [The president is now in charge of picking the head of the Copyright Office](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcnBRSXBPR19UWjJZNWl4czFabFFPcm15YmJpV05LQnlFM1FxaFdVbEl1OFpMSzB0Tkl1ZXRmMDktaFlCUjF0T3paWU12a2dwMjl5Q0Z6SjZ5aGRTM1l6M2pxMWw3cGlrZ0p0VUY2dkJ3TG9oTGpPLWFGOFlxcFBjMkQyRHlLN05zZnhfa3BManIyRnY0UXZZOWRoVHFHejZ2b2hTWUpsSmgxN2dtQXNuNkhJUG5pODZtRXNN?oc=5) (NPR)
+6. [Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed](https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2EzWk4xZlU4Z2dmTEl0TU45cXpzZHhpUWt6Vm9abVJmOEd2TVpsbzZiX0xQWTdNUXMyVkVHODZfVkxDS0FRUHowTkUwakNZeTNiUFFlUno3N2R4cmJRMmo4YnpFZWt4eC1tTHJ5eUpSZ3ZCbVdteUNIX1BoY2UzQVVNVm9wSnJoMHBNZE9CNEhLc2NMNjlZOVIxcUlVV2cwSFlF?oc=5) (AP News)
+7. [Three children, one woman stabbed to death in Florida](https://news.google.com/rss/articles/CBMinwFBVV95cUxPZlRha0VaOFg2SkplMmNZeWJjRDBVTE4wMTduRmFjQ0ZLT1htckR4WkxwS3IwdDVCRzQ3WUZ4NS15bFh6ZWNkUHBTbGRBOEZjMS1RdXU0MDdNSzFvSHlCejVSRHNRZjdJSXFuSXJtS0ZZZmZ4UHFpank5cVZzZFg4ZWUwRHVrYTliUDc2bU00MmFfeDJwdjV2bnJYZW1nZm8?oc=5) (Reuters)
+8. [Northern California forecast: Storms bring heavy rain, Sierra snow, gusty winds starting Saturday](https://news.google.com/rss/articles/CBMirwFBVV95cUxQWkVTYTZQdkdsMzR5RjdOcEl5Q2lheG85Y3Fodkw5Y0hvcDZpbS1GaUdUSE9ZdVRiNnRzNkNBU3ZKMVBJX1FJN28zRkxnbDJnWU9lZUlONDNzWTR2Ui1tV1U2d1hJZVRsM29ESXQxVkVzRXVnZ0YwMFBfa2VxRmdsYUY3ZmFNWjRKZE9DTU9tM05EOWY5Qk93Rk9MM1FzNHlqeF85bnJpZEhKX09TaHc0?oc=5) (KCRA)
+9. [Heavy rain, strong winds and flooding concerns return to Maine Monday](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNldvVTBkUThxdk9GN01lZ3MyOWpQRUVuZV83SjNFWFltc1M5ME9NbXViMU5ZcGFtbmlHeUpDRWhza1JiZW1Id2liYmF5aE9SMlZNNkRnNi1PTWNHZmVsSXNrY01OSXkwRkdZSkhTb3dmZFppb3NLUFJZUEs3OXJsSnkybFNnTHJ2cHVJbFRqRTdNenhoYnM1RkRwejBwckpPN0xKNlEySXhRQQ?oc=5) (WMTW)
+10. [Kwanzaa marks 60 years as Detroit and other cities plan public celebrations](https://news.google.com/rss/articles/CBMipwFBVV95cUxOOHRqUkdySEZrdlNqZ2RsUkxSc3N5bDZ2ZFhmdDNrTHVscXdCTU1EeUs4R1llR3B4bG1Lbnd1RkZYb2FrVlZXeDdfM1dPazZuR2QzeU44T3FIeHktX2QzS1JHWWdURU9SNE5GWjVWLVNPcWEyR1RCWDE1MWlDaFBMay1MaDdMYWJuVUl0dVRYeFZNZUd0ODAyOGxqZS1rRDBJczRZcTh6Zw?oc=5) (AP News)
 
 ### What the world was reading on Wikipedia yesterday
-1. [King (2026 film)](https://en.wikipedia.org/wiki/King_(2026_film)) (617,898 views)
-2. [Harry Potter (TV series)](https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)) (446,017 views)
-3. [Avengers: Doomsday](https://en.wikipedia.org/wiki/Avengers:_Doomsday) (432,678 views)
-4. [.xxx](https://en.wikipedia.org/wiki/.xxx) (387,504 views)
-5. [Clint Eastwood](https://en.wikipedia.org/wiki/Clint_Eastwood) (386,300 views)
-6. [Saturday night special](https://en.wikipedia.org/wiki/Saturday_night_special) (345,976 views)
-7. [Werwulf](https://en.wikipedia.org/wiki/Werwulf) (333,235 views)
-8. [Cédric Doumbé](https://en.wikipedia.org/wiki/Cédric_Doumbé) (308,034 views)
-9. [The Further Mis-Adventures of Cliff Booth](https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth) (177,509 views)
-10. [George Michael](https://en.wikipedia.org/wiki/George_Michael) (160,512 views)
+1. [King (2026 film)](https://en.wikipedia.org/wiki/King_(2026_film)) (539,928 views)
+2. [Harry Potter (TV series)](https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)) (534,810 views)
+3. [.xxx](https://en.wikipedia.org/wiki/.xxx) (449,336 views)
+4. [Avengers: Doomsday](https://en.wikipedia.org/wiki/Avengers:_Doomsday) (438,750 views)
+5. [Werwulf](https://en.wikipedia.org/wiki/Werwulf) (423,713 views)
+6. [Clint Eastwood](https://en.wikipedia.org/wiki/Clint_Eastwood) (258,215 views)
+7. [The Further Mis-Adventures of Cliff Booth](https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth) (186,628 views)
+8. [Bel Powley](https://en.wikipedia.org/wiki/Bel_Powley) (164,862 views)
+9. [Dune: Part Three](https://en.wikipedia.org/wiki/Dune:_Part_Three) (160,919 views)
+10. [Boxing Day](https://en.wikipedia.org/wiki/Boxing_Day) (159,207 views)
 
 <!-- NEWS:END -->
 
