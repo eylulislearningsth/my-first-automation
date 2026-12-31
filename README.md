@@ -8,31 +8,31 @@ Every morning a GitHub Action collects the stories that are blowing up worldwide
 Each day gets its own file in the [`news/`](news) folder, and the latest list is shown below.
 
 <!-- NEWS:START -->
-## Viral news for 2026-12-30
+## Viral news for 2026-12-31
 
 ### Top headlines worldwide
-1. [US-Cuba strikes latest: Trump says Washington ‘will never apologise’ as Rubio holds ‘good talks’ with Havana](https://news.google.com/rss/articles/CBMisgFBVV95cUxOTWctem10WEdpNHN4MlpRRm4xVFR5UzdZTW12UmNubG1wcm5zd1g2ZTR2blhqXzhpMk9SUEc1OFUxLWhEclRlSzM2VnRBTE9fR0tpRVctSWgzOEY0TmdnbGRacl8tT19iZHVfLVVwQ19SVnhaZ1Ata2tJUGhWWkNGNGhIZ3MwS0YzeWI2MGRoejh2QTlBclJkR05TSl90SldFNnJBb2wtdWlycVJFRGV6Tk9n?oc=5) (The Independent)
-2. [Massive storm lands in California as state braces for flooding and blizzard conditions](https://news.google.com/rss/articles/CBMid0FVX3lxTE5XN000bTJiUFdwdEdZcXNJS2Z3bVh6alEtVmp4Mk13TUJuUVo4RTdLYUxrN1dJT2lPOGRabVJncHowWm9fSVpYem9ic3dhMmk2azk0NEo0V0FaMDhSR09HLXA1OXdxZVN6YWhNcWppVUkwNG1ibkVr?oc=5) (NPR)
-3. [‘It’s been a whirlwind’: Thousands of Americans feared stranded in Cuba after US strikes](https://news.google.com/rss/articles/CBMihwFBVV95cUxOdEswMEswd0pTb2t2VTJCbVdSRlRpbDlKdUVpdXpERmRHUkg1NnBHbU5Ma1ZSMGxKRGdvSllRSFRvVFNDS3BBM21aT05mTFdhWkIwN2EzRl9EQVB0NjNqdEJ0dW9yZGstZXdob0JxYm9DNEdXbkFLZ0J0NlhTLXdvdWs3SjJtSXc?oc=5) (CNN)
-4. [Trump defends Cuba attack before Latin American group](https://news.google.com/rss/articles/CBMie0FVX3lxTE5XN3NqRnJqUXViYTVfTHBXY2lSNUJ6S1d5S21jN2Y3TE5SOHFtaW1iRTlfOTV1T3J3XzEyaG93ZWFOLUphaVl0WkdkTGd5OVdhVy1aR0dpUExsRXM2a3RIdzNKT0I2S21yT3hTalk0TkxuM1JpdzBQUS15cw?oc=5) (AP News)
-5. [Rubio Spoke on Phone to Castro’s Grandson After U.S. Attack on Cuba](https://news.google.com/rss/articles/CBMiggFBVV95cUxOS3BzbThYSXZCaXRLdFNGR0dBQXAxY3RsdUVBS1B2YXRWYzgzN3BYRkF6TXBQUlg1WGoyRlFyRWJmbkEyY1F6WXNzQnN2ZmZMYm5yWTJMRWpLSlFaVzNTY0xPeU92bmxabUN0NTJLVTlZLUtObV9IVy01WmNhRnZLWGdn?oc=5) (The New York Times)
-6. [Woman shot by Oregon police reportedly asked if officer had a gun](https://news.google.com/rss/articles/CBMijwFBVV95cUxPSGkwQlN4cEFtUm9UVHNYM0JPdGFaREczcE9RcHhwekhpU3A2eUVDOUtqMlVvQnpqVlVqdzJXRjI2aXVCcUEtUUVVT0xOdUxnbW8xX0JNTFQyaDN4N09FVFpwNEx2MmRzUm9YVVF4blZ5U2JPaDBGTFd1clRUd01XaFpXMEowVmhUcktQT0RzNNIBlAFBVV95cUxQYXN1ZWp5UnZ1RG9FSjM1NmJyaC03N3VnRU1oaGQySTE1di03Sl9VX1dqWXpMQTg3WEhHVmNoZU1DSUdlbXlPM19XOUpna2JBelNna3Radm5NN3kyeHlUWk5hRTF3aWU2cXlrMXRMSWhxeENjRE9ZUmczZU04SjhGbm5lT2Q4MnZ0T1JlakpYcjlkUmF2?oc=5) (NewsNation)
-7. [Democrats Rework Their Congressional Agenda After Attack on Cuba](https://news.google.com/rss/articles/CBMiowFBVV95cUxPNGJublZWQ0JmbGVHNVNrVjlPMUxjNjBpXzBFOF9VTE0tQ2I1ZEFkMW1oRlBqZUwtMnhNVTN3RDZxRzlwXzJIQWFBYzJOVjN1ZnlieTB1X0w5UUF4bGNnMFhfRlF4aFZfdGNReGEtektWTDRmOVJTY0NMb2RJNVB1TVE0TU4wNTFLY0syYlpDSDl3VWhrYkpxX2JfcEpyS2trQVBv?oc=5) (WSJ)
-8. [Trump confronts a Cuba bind after strikes](https://news.google.com/rss/articles/CBMilgFBVV95cUxPc2UxaFJkZVlScThaU1V2TlY3Sk1leFl4aVRqTllKS05rV3ZyRHJHYjhGa1pucXhWR0t5bEtLZkRacThLZWdveTh1d3VLQkhnVi1lNVQycS1NeGlhcDBXcENuZzR2NnMxd05IVzNnalItVGZHQTl1VWZQOGUwUE1hRDhoay1JT3p2cEVnWDU4LUdKVGdSdFE?oc=5) (Politico)
-9. [Jaguar spotted in Arizona, 3rd endangered cat seen in area over last 18 months](https://news.google.com/rss/articles/CBMijwFBVV95cUxQdVg3NG9zRTN0alhGMlEweTlVZjUwUzhGQ3ZVMEc2ajd6bmJFZTRnQlQtbnZ6NzV0cFVmRzlFWWl4US1DRkttNHQtQXJuUVdJcFFOYy0wNjAwLW9qUzlGS19oWTFBODhuM053VUxuOFRScVhWYWRsNGI4UlB3eExwWjBBa1dfN0R3RVJmT1ZPYw?oc=5) (CBS News)
-10. [Fidel Castro’s exiled daughter tells Cuba’s leaders: ‘Realize you have lost’](https://news.google.com/rss/articles/CBMihwFBVV95cUxPd2k4LVFGM2FkVjRpb1o1ZnpQWmhZekczWVhrTnY3aGF6Mzdka1VoX0djNDhPdjZSb21qM01mVDlqbUFoVlRtWkctWHB3eEVxcXduN1dHMGFzUXQ3UUFMbHRSUUN4NG9LQjA0TlV5Q0JoX1duVW1UQ3EzczBIcld1QnhfaF9HNTjSAYwBQVVfeXFMUHZoUkNBTkdCbTEtUkl6YWJqMzEtVXpvdVhOT0w3dW0xZ0Q1eGk4X1FONlppeDRFNS02SXdpZlpjN1ppQ3M0azA5RWxGMVk2VkROS2ZacXF6d2V2VVhzQnNCLVZvRlFRTk5tSHl6ZlZtQTEyMVlFY2h0ZjR1VXBBTU1uNDk5bHpfUU1INlg?oc=5) (The Hill)
+1. [Rains hit California as a major atmospheric river storm is set to soak New Year’s Eve](https://news.google.com/rss/articles/CBMirwFBVV95cUxPcWpRRkRDZW9kcGE1ejF5bXdnWDRsUUQzUmEwRi1WWXNpLUVUUkxtamxQSzhVbFVqems5aUpmekJJdFNOWlQ0UmZDeTBOWHVMbjJsczVLQ0tFWTBRLVZlZkxOOVd3aWlFeE5QZUNxQUFvZ05BbFlZWEpicTlxY0JmNEszdV9NRGNVWjJhYUdaMEJWSlJKTUU2bVZjd3JPQUo3dWJ3VDJEY2I5NVR4MXRZ?oc=5) (NBC News)
+2. [Trump meets with national security team to weigh fresh strikes on Iran](https://news.google.com/rss/articles/CBMif0FVX3lxTE42elpQOWlHY0UtY1hIMVhhRUtDdTZOS28tZVFlT0NFeHBSdUUxZW5ZSkdmZ25IUmZPWERDcklQS1dLNjZjek44cm9RRTdMZ0lmdGR6c3RmRUJNblpOVWlWQ29WYUFob0hPbW1JdE04QVVPUXhXVl9HaEZOTVhrWnc?oc=5) (Axios)
+3. [Trump has formally notified Congress of Cuba strikes, calls attack 'limited, measured, planned'](https://news.google.com/rss/articles/CBMijwFBVV95cUxNelNmUGZnNV9DQjlPWDZjTEJaWF9uRlNIcHVMckV4bWdBWnBfNDE1a2Jxa21WYVg5bTItYkZoZUhjLWNHODRPTnhfUkVMLUNoOUk3LWozaFVuTnU5ZEZtb0Vvd20xTUJXV1dOalBWdVJBM2xkMjlkOGxpMHk5M0ZqbktiYlAyWXBYX01adlVnUQ?oc=5) (AP News)
+4. [Trump signs legislation to ban Chinese cars through at least 2042](https://news.google.com/rss/articles/CBMipwFBVV95cUxOcGhweTVpTDFOaDlWeDkzLUdjODRUWmhEN0I2M2p0Z0NQMTVHa3M3ellEc05fUGtZR25ULTgtR1ZJX2szT2VkU0tNZktpdG5DWnRMOE1JSjlKVGRTOVpOWEtCWHZPSzAzUGlTVTBqbXIwSUFjTmtOQTNSS3lxdHc5TkRpZTU5YlA2Mzk5UHVtTWFGREQzM0FHQUc0Y2haX1N4ZVg5YW4xQQ?oc=5) (Reuters)
+5. [Four of Trump’s D.C. construction projects up for vote at unusual New Year’s Eve planning meeting](https://news.google.com/rss/articles/CBMiywFBVV95cUxOSUxBazN0a3NWemYzVXlhZDZxNUdUTmJJQWZ3WHF6dDdjZnZUOU5MTnJpb3NsQW5pcVRoOUFiSS0xLXI0UHdWcWZYeURkcmtRRDZJZ2Naa3UtOFU1V0tlbTM5bjAwRFFaQnpYLTRuMmpoMS1ZeGRqR05hSGctbHItNnM4RDNvRlJKcHRRcFhhV2VnZlk5bFZBa3BhckVhRG11akw1dlJhZzllVG1RdzJnWmdrOXl6TmVVSWZIMkphWEQyaHBxRmxKSl9ubw?oc=5) (NBC News)
+6. [Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows](https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ0FjTGxUY2twT3hYbjRoVGVGblduZXBtX0tXcTNzRFJweFpsY0tHUDREaTFJa2RYODRIRnF6bEFkZkdHOVpWX1VvcHhGb1g0amZ4ekxGSXRWc1I0R3F0WGxVM0g4bExySFVIUkxKXzNWTlJPUUt3Yl9sVktHcU1CVw?oc=5) (NPR)
+7. [Tiny Oregon Town Reels Under the Spotlight After a Police Shooting](https://news.google.com/rss/articles/CBMihwFBVV95cUxNODQ4cy01R1ViRkR1RUctR2hFVDFmN2JFdVA3S0NTQTl3TG9maklIQWpreS15LTcwc2k4X09aZjVaQXF3ZUJ2VVRrakxkN19UTlRmX1FoNnhHekVublU2RkhiMFNrOTBVdmlCdHJueFJ3QjFtaXBQSTlENXg0bURrVEIzWkVtdDg?oc=5) (The New York Times)
+8. [Gen X will outnumber boomers in Congress for first time and Lindsay Clancy judge issues key rulings: Morning Rundown](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSUtVNERtcjN1OW04LW9WYTdqNzAySUJHYm4tLWFiWWFudXpzd2hfTUpFUTZYc2drUElLb2M3QWJ2UF9US0VoWG1tb1lCaVZIWk5iOEptOThYZGd2Rl81TkpkZkFPZXdsWW1GRWtCdTZsdFFMUFBtTkp6SGRrdjV4bVNMaWt4cUpOSGotSDl6cldPNjlzWnJDTVFnUmFYbEN2RktoWEtIMXgxb0hQTmNqMWlxSVNNcmxy?oc=5) (NBC News)
+9. [Bryan Kohberger’s family discussed Idaho murders before his arrest](https://news.google.com/rss/articles/CBMirAFBVV95cUxNenM0X09YQlp5WVlnX2VtSUE3WU1oTU0zWFZXTXJ5RDVLaXZEejVtSTNJSDFMX3lBdFFmWlEwT09IWWRhcHdfOTdtTVJ1dTF5RWpKd2JNalJ3YXRURllPY1F0em5pcjJHTjlqMW9RblZicmNuVnhUZTdmTS1wdHp3MTMwYXV2ZmhLOU1JNFNDQkV3UnpNcmxkZXJhZnE1eXhPX25udjRZYU1GWjJ6?oc=5) (The Seattle Times)
+10. [What we’re watching for in 2027: From the Politics Desk](https://news.google.com/rss/articles/CBMimgFBVV95cUxQOGVaVnJ3T1FTUTM0cHpyS3JEZ1FmNGdyUEUwVXJJcmpNNmlDODNIOHNzVDN4ZG52eHBBX0lLSC1DRUkzQXduRlZEQzdUb3QzeUpLeTJhYWhtMUUxdXhUOFFTU0dVZTJNc1c5czNpem8yNm9UMWhnalI2NkR0SEgwcW9YWFE3UkpoNGZpb3h4bVo2N25WckVhdll3?oc=5) (NBC News)
 
 ### What the world was reading on Wikipedia yesterday
-1. [.xxx](https://en.wikipedia.org/wiki/.xxx) (433,802 views)
-2. [Avengers: Doomsday](https://en.wikipedia.org/wiki/Avengers:_Doomsday) (332,375 views)
-3. [National Payments Corporation of India](https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India) (324,263 views)
-4. [King (2026 film)](https://en.wikipedia.org/wiki/King_(2026_film)) (310,490 views)
-5. [Werwulf](https://en.wikipedia.org/wiki/Werwulf) (205,728 views)
-6. [Harry Potter (TV series)](https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)) (205,443 views)
-7. [Cuba](https://en.wikipedia.org/wiki/Cuba) (177,047 views)
-8. [Clint Eastwood](https://en.wikipedia.org/wiki/Clint_Eastwood) (164,781 views)
-9. [2026 United States attack on Cuba](https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba) (159,204 views)
-10. [Irandu Vaanam](https://en.wikipedia.org/wiki/Irandu_Vaanam) (157,633 views)
+1. [.xxx](https://en.wikipedia.org/wiki/.xxx) (729,424 views)
+2. [Avengers: Doomsday](https://en.wikipedia.org/wiki/Avengers:_Doomsday) (314,008 views)
+3. [King (2026 film)](https://en.wikipedia.org/wiki/King_(2026_film)) (270,276 views)
+4. [National Payments Corporation of India](https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India) (236,507 views)
+5. [Werwulf](https://en.wikipedia.org/wiki/Werwulf) (208,736 views)
+6. [Diógenes (footballer, born 2001)](https://en.wikipedia.org/wiki/Diógenes_(footballer,_born_2001)) (156,615 views)
+7. [Harry Potter (TV series)](https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)) (155,740 views)
+8. [Irandu Vaanam](https://en.wikipedia.org/wiki/Irandu_Vaanam) (146,739 views)
+9. [Deaths in 2026](https://en.wikipedia.org/wiki/Deaths_in_2026) (144,943 views)
+10. [2027 PDC World Darts Championship](https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship) (137,087 views)
 
 <!-- NEWS:END -->
 
