@@ -8,31 +8,31 @@ Every morning a GitHub Action collects the stories that are blowing up worldwide
 Each day gets its own file in the [`news/`](news) folder, and the latest list is shown below.
 
 <!-- NEWS:START -->
-## Viral news for 2027-01-01
+## Viral news for 2027-01-02
 
 ### Top headlines worldwide
-1. [US raises tariff on Canadian autos, intensifying trade war](https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlRfZzQ5Ul9ILUZDZWNlMWt1T3RkVEdzbWVWbmZINWctUGpwa05TR2ljR3A3TklhbjUyTWlRRTZnTGtqLU1GbkRFU2VNejlCTGZmb1huRGViTEZtR3p5bHpNYmdQMVhyLVhZWE52SzZodmhvRUszQnpEVHphaUlGVkNnZi1zRXBFVkk0NFBheGdPSGtQdFo4?oc=5) (Reuters)
-2. [Panel advances Trump plan to build plaza at Lincoln Memorial, paint Eisenhower building](https://news.google.com/rss/articles/CBMitgFBVV95cUxObUZHRE9MZXFSTU9KMi0zYmwtVW1rUXFwbDFxLWxheldqV210TGxzenBoNlRzVVlUNVZ2Y0JZa0lqSGZzR3dJRmxEMlE4cm9KN01jOTdxTWktVkVxcmdLZFI3Y2tPbXZwZUVvT2oxMTc0TF9ZOXZxelV4N3JqMVhMODlQWXJ0MXNObkQ0cjc4RVlJdUgtZERpQUFZUXdacWNnRGhuUERoSW1mSkswT3lybmRXRW1idw?oc=5) (The Washington Post)
-3. [Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5) (Reuters)
-4. [New Year's Eve celebrations ring in 2027 around the world. See the photos.](https://news.google.com/rss/articles/CBMif0FVX3lxTE95aXV5TFlwR2NjbTJTbUhGenRJQWl0QTJvX0hMS0JYcVJobU0zQktWcTVSRDlheUN2cllKbU9mSEppM0ViWnRtVnpKVzI1MlhQOHpwNUZydTYtWXF5ZkZEMmdJdTI4ZWZrSi14YmlOeENBM2JzRjNUWDZKREowQm8?oc=5) (CBS News)
-5. [Southern California storm: Man who lost home in Eaton Fire has RV demolished by tornado in Altadena](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTHJFaHhTWUdZQV8tdXphSHF2RFlkU29JdXM2Z3V0T3BGZGt3Q3RTOVgzOVZadFI3MkVnX3l2dW5YcmN1STNfazFnZVlGX3ZPSHdBSDg2TVFqUzBmZk83bnk2TV9ZWnYxOThwQjhsTTRLWXd1R1RrLTl4blh0dGJVbmdDNGJSbHZyb3Z2cjVSdFNydmxSeVh2WWtBam9hYVNRbXE4aEg1eUdJcEpWMndpODRqSG5OSGZE0gG-AUFVX3lxTFBsNWxIT19tLVVRY29CQlpTa0NaS1BIejNSc2JLTEZPNTdfTjh4bi00UkZLckRtdTZiRlo2azdKSHNMTE9GU2VCYTd0U2hTZDZxT1FDeWUtcE0tbUNLZFF4R1c4NlNfNlJKb0hfNWI4TXBNVXBwTERVdkllX3hOdFd1Mm5aN0NtaERnWEp1SDgyVmlfTnVYckxsQ0VoY2pRLXNka1FIX21BVmJQQ3A5aUdpS3dRVlFkc0VwYTEzRmc?oc=5) (ABC7 Los Angeles)
-6. [The first day of the Democratic Congress will go like this](https://news.google.com/rss/articles/CBMihgFBVV95cUxOQXlqUXFpSGRRV0RTamszQ084d2NZTV8xWmZreUwzbk1Qbnc3MEtkbjRLRGFzSm1JeFJ3WE9PRmUwdjRTcVUzWjhJdHRUbi0wXzM0S3hSRDVtb0I3aHNHMjRVUkZHWGNyOFZFTVQtbmpqakh5ZzJqSVdBOXJ0N0c3VG4tYjlRZw?oc=5) (Politico)
-7. [Bryan Kohberger "seemed really freaked out" and talked a lot about Idaho murders before his arrest, sister tells FBI](https://news.google.com/rss/articles/CBMimAFBVV95cUxNeGsySkJJaE9VUlZCWDJJelM1SF9hSlF3QjFSSk5EbEdYMGxXNXM4WS1VVkJiMUx2UVVzUEFMUE5yMHhqVnlKRFR3U2lsekxmaHE1UkZGSmxVR1liX0dPR01MZmFIX3luSndfTml4S2hndWNlTlA3WVJJcElvc3JhcTlIM2NlcFNfcFE0Z2x2ZE1rV2hIUGdIeQ?oc=5) (CBS News)
-8. [California Supreme Court denies Gov. Newsom's request for death row commutations](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ1dQUXpBajZlR0JGRWVmMHFDTmd1UF9VcHhQaWk5UF9YTW9QQ3hscU1sRF9TZFNGa1RNamtEc3hJQ1pLZk11alhUQXk2cHpfMFJTRWg5VnAxQUppQmMxcExwdjdGeTh3b0VRSERRRGxHWTN1aEVDc3lBODFEV2pJd0FheTZmTERsUmYwM3lJblpSRjdRUjF3b1VsYUVlS3JJ?oc=5) (KCRA)
-9. [Newsom opts California into federal school choice program dividing Democrats](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOGhCMVVyVUo3azdCNXdlWE9HcGQ5MnFPSHFDSEpES1ZQVHJoa21rSkpYWnFLV3dNZ1ZjS0RSbDRmUldDOWM0b1JHeEpOcHVnUkZmVTVSWXVpMWFlcEtkVzExeGI2Ty1ESnZtT2tuSl9CWGtCYUdJclI3ZFRMTGpJZmpEWGwyaDBuRTZuRV9xVFY4R3NhZWVnd09xREVPRHVGUlFXQ3ZGWTE4UnZNaG5hNURVekZfanpiUkxzY2JCdFZtTEh0enVjc05KaUVpSnZC?oc=5) (NBC News)
-10. [Trump revives a Red Scare law that sought to outlaw an American political party](https://news.google.com/rss/articles/CBMigAFBVV95cUxNQVBnWGJrYzN4VHVqdl8xd2VwVEJENEZfejVDeElEM2NvX1V5ZFJRQ1J2Z01iVy1SVmptUzZqSzN2YURHUVQyeDJJZGNmWVctSS1fdVlWdFh0bURPVDg1WjJfTlh6NXdOcHlsRFc5S0pfYjJ1SWM4RWl2eFBLSWhHMA?oc=5) (Axios)
+1. [Live Updates: Iran Fires Missiles Across Middle East in Retaliation for U.S.-Israeli Strikes](https://news.google.com/rss/articles/CBMid0FVX3lxTE9ra0JJam9ibWxJcjV2Ql96YWRQWE54T184SkFqTGVoUWJpVkwyMWVKdFAtUDlkbHMweFI3eTVTSlY4a1podXRUTHJ5QXhXREZRMzR1VE94WXUwa0FIaEhBbjBQc19OTklPeTN4V1hKZmNwTi1SUmV3?oc=5) (The New York Times)
+2. [Cuba expanded drone program after Venezuela raid, spy chiefs tell Congress](https://news.google.com/rss/articles/CBMixgFBVV95cUxOT3dvdVZJLUNvdEhkZ3NBYllna01jenA5T3gwRlRHRXNRY3U2OFlGWTF2SlRUX2dpWTBVb1NJeWhYazVSUXM2My1ocUdDSXY1Vk1iVTNEZmtXVllVaE1CSE9uUG5Fa3dIWjBVTEZSVGcteXdhTlllNk9ERm5QcDRId3B5RWNmdkdralVEU2pPTGNEY21rWEpSb01fMlg0T3RMQ0N1V1ByamJkeVd2X25sMW5BelNwd1NrZkxycjNHVGM4bW5MT3c?oc=5) (The Washington Post)
+3. [Oil prices set to rise on renewed Iran strikes, analysts say](https://news.google.com/rss/articles/CBMijwFBVV95cUxNMGtMVDZ0b1FLLU9qaTFKaTE0NmFadWx1VDdIckNKaFd5VUU4MG91VWJzZVN4d0FUOHhZSnFnM0NoN1FmbzhGaHRRN25vTTRBNlRjOUF4aENvTHpKUW9DVkd2NnU1OFduVWZMbHh1dWFlaTVYVWplTlVOanVqY0xwREszODl4R1Q0dlpGS2FhNA?oc=5) (Politico)
+4. [Trump restarts Iran war with massive strikes, says leader may have been killed](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5) (Reuters)
+5. [Wisconsin governor grants early release for 'Making a Murderer' subject Brendan Dassey](https://news.google.com/rss/articles/CBMipgFBVV95cUxPT19mLTk5OVNZMG12eEhKR29sWXBjb28zbzdKZzBodmVyTEhkWUtXdXFWRVY3bkVKQVhMMk9KTWh5TFBaV1JrcmNXQ2x6ZU8zM0RqaWdyUERzcEpkQ1JBdVB5S09RU2FvdlRCeFhPcTFFNWpjNTdaYjl3Z0tpVlpkTmRIY1paMEZRQzFiZjNEUU1EblFNVlAzUll4d0wwLTFPem8zS1lR?oc=5) (WISN)
+6. [East Village box truck explosion injures 8 on East 10th Street](https://news.google.com/rss/articles/CBMikgFBVV95cUxNTVVNM1ZYNnNXUldaeG0wYVU4UGNsaWdNUjBDeDRxY1VrZGwzcmF4bU9qeFlIcnpVQ3N0Y2k1MWI4ZDBZVW1ZRDRQeXdMOXVIV09vNmVrcGR0R1BvMHY2azRHdGRvSXdRMGZGWVdQSEZaR1hoVEdmUi1JT2lRQTZCVVNaTXZoY0Q5alBFekUyc3l2UdIBlwFBVV95cUxQWnBiZkc1TlppQXhXUHk0el8ySXhpLTljODdKVXpOcXc5aDBlWUZOdENEWnBNNTJuYnpqbHpWZjlUTUdNZEVyb0drRzVrc05DVDlfdXFBMTBDV1h4Q3QyWUoxa1FpdXloLTE0aWstdlVqZlU1UlJoY19LbkZqcE1yRExzY1lUazZSb2w1dm1kX3NGdkVSSWln?oc=5) (ABC7 New York)
+7. [New Year's storm batters California with flash floods, tornadoes and a mountain blizzard](https://news.google.com/rss/articles/CBMigAFBVV95cUxQYVYzWTFrUDNYVnJIeFQwWjRZTVdCekFyUmE4czNCTGl4dDE5LUNMcDBCemtmNk9ib0dpQmtQaHZHN1p2VFFGSzljR3UtRU85ZjJjVFJzMmd2VDNkTm5rT1d4Q254d0J2S1BuQWF5WGFvRzBQMzRGckFfRng2SUI3Vg?oc=5) (CBS News)
+8. [Beijing vows 'countermeasures' after Trump announces 15-year ban on Chinese car sales](https://news.google.com/rss/articles/CBMizgFBVV95cUxQQy1iNjB1NmdjdVBNSzgwTEtTQ1VHM2FiM3Q0dThpT2hzRjRLYWF5cUQyU291VHkyRjdNc1RjYTNGdktqVFUwRjJpbk14cWRwS3I4UDdTdk8xNTZXTXVhd00xVkJ5UkhWbjNOMW1WTDl0UFp4U1NjWVhlOThFbGMxVTdmeFZaZUhSTTlqUlBkWGpDU1RObWFoeDJjeExHdmZGNTFXRE5uTUVpVVFRb09XeXlCTEZoODRWbUhlN1FxQ2gtc1lvNVM2el8zZ0J1dw?oc=5) (France 24)
+9. [US intelligence chiefs say Iran accelerating chemical weapons development](https://news.google.com/rss/articles/CBMixgFBVV95cUxPeUFlQlpHRGpUTmNsQ0otSW0xT2Z4R2g2TmxXLTlFbmNaS293Xzk2c1dXY2ZoNWN6UGZfSllsbmkzOUh2SC1tdVJkNkVOVVdNc3ItYlZkeFYwT1V0QkRsSWVkanJDNHpHMm9JanZsLUFjZFQ4c0VvNlg2TG1zUG12MWhmZWQyUnVSc0N4SlZpd0xpVVlFVnRFLTVVZnRYWmhiT1puZ1BVVVdEMVNJbUlVNm1iR2I0RldzQWN0M01ZdWhpOEdDanc?oc=5) (Reuters)
+10. [Reported levee failure causes life-threatening flooding in Victorville, Hesperia along Mojave River](https://news.google.com/rss/articles/CBMiwAFBVV95cUxON1BMUGxsQnhTZFRlY29GSnVTTzJoQk5xa29jRldXUTdhdjFHUEF0WFhvVC1NX0ZzeHhQT2xqOGlwdEh2cUdISkJmNVo0VnRnREJfMHh2SXVXbExwc21rc0V4cURYdWhOR3RpaUhiQ0RzZ21JU25JbGRmNU1nNTBGMFB5RlhPdGVMclVOeGZ0ZWpCVGpZSlJKMjA3TTFtMHZPZFFIdGNseFFucUFlZExuWGhuQmxucEtGMUxrV19oTFU?oc=5) (ABC7 Los Angeles)
 
 ### What the world was reading on Wikipedia yesterday
-1. [.xxx](https://en.wikipedia.org/wiki/.xxx) (416,303 views)
-2. [Avengers: Doomsday](https://en.wikipedia.org/wiki/Avengers:_Doomsday) (274,387 views)
-3. [King (2026 film)](https://en.wikipedia.org/wiki/King_(2026_film)) (220,669 views)
-4. [Werwulf](https://en.wikipedia.org/wiki/Werwulf) (184,047 views)
-5. [Deaths in 2026](https://en.wikipedia.org/wiki/Deaths_in_2026) (154,974 views)
-6. [Irandu Vaanam](https://en.wikipedia.org/wiki/Irandu_Vaanam) (147,504 views)
-7. [Harry Potter (TV series)](https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)) (125,013 views)
-8. [Dune: Part Three](https://en.wikipedia.org/wiki/Dune:_Part_Three) (115,905 views)
-9. [Mary Bell](https://en.wikipedia.org/wiki/Mary_Bell) (98,033 views)
-10. [New Year's Eve](https://en.wikipedia.org/wiki/New_Year's_Eve) (92,074 views)
+1. [.xxx](https://en.wikipedia.org/wiki/.xxx) (292,179 views)
+2. [Avengers: Doomsday](https://en.wikipedia.org/wiki/Avengers:_Doomsday) (280,088 views)
+3. [New Year's Day](https://en.wikipedia.org/wiki/New_Year's_Day) (248,016 views)
+4. [Mary Bell](https://en.wikipedia.org/wiki/Mary_Bell) (239,758 views)
+5. [King (2026 film)](https://en.wikipedia.org/wiki/King_(2026_film)) (196,178 views)
+6. [Werwulf](https://en.wikipedia.org/wiki/Werwulf) (183,810 views)
+7. [Journey (band)](https://en.wikipedia.org/wiki/Journey_(band)) (147,476 views)
+8. [Harry Potter (TV series)](https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)) (145,876 views)
+9. [Irandu Vaanam](https://en.wikipedia.org/wiki/Irandu_Vaanam) (141,203 views)
+10. [Steve Perry](https://en.wikipedia.org/wiki/Steve_Perry) (140,570 views)
 
 <!-- NEWS:END -->
 
